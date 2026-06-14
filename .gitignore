@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+whisper_env/
+
+# Databases
+*.db
+
+# Environment files
+.env
+
+# Audio files
+datasets/audio/*.m4a
+datasets/audio/*.wav
+datasets/audio/*.mp3
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

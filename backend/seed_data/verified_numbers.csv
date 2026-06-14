@@ -1,0 +1,510 @@
+phone_number,organization_name,category
++1-800-BANK,National Bank,Banking
++1-888-POLICE,Police Department,Government
++1-911-EMERGENCY,Emergency Services,Government
++1-800-AMAZON,Amazon Customer Service,E-commerce
++1-800-APPLE,Apple Support,Technology
++1-800-GOOGLE,Google Support,Technology
++1-800-MICROSOFT,Microsoft Support,Technology
++1-800-PAYPAL,PayPal Support,Financial Services
++1-800-IRS,Internal Revenue Service,Government
++1-800-SSA,Social Security Administration,Government
+112,"Emergency Response Support System (ERSS)",Government
+100,"Police Control Room",Government
+101,"Fire Services Helpline",Government
+102,"National Ambulance Service (NAS)",Government
+108,"Primary Emergency Medical Services",Government
+104,"State Health Advice Helpline",Government
+1098,"National Childline (Child Protection Services)",Government
+1091,"National Women Police Helpline",Government
+181,"Domestic Violence and Women in Distress Helpline",Government
+7827170170,"National Commission for Women Helpline",Government
+10920,"Shakti Shalini Domestic Abuse Support Helpline",Government
+011-24619821,"Sakhi Women's Support Centre",Government
+18002000737,"National Rape Crisis Helpline",Government
+14678,"SUBHADRA Yojana Support Helpline",Government
+14433,"National Human Rights Commission (NHRC) Helpline",Government
+14456,"Persons with Disabilities Support Helpline",Government
+14567,"National Senior Citizens Helpline",Government
+1291,"Regional Senior Citizens Emergency Support",Government
+139,"Indian Railway Security and Passenger Enquiry Helpline",Government
+182,"Railway Protection Force (RPF) Safety Hotline",Government
+1322,"Indian Railways Integrated Security Desk",Government
+1512,"GRP Railway Police National Control Room",Government
+1947,"UIDAI Aadhaar National Support Desk",Government
+18002581800,"Passport Seva National Customer Service",Government
+1033,"National Highway Emergency and Road Accident Helpline",Government
+1906,"National LPG Gas Leakage and Emergency Helpline",Government
+1070,"Central Relief Commissioner for Natural Calamities",Government
+1078,"National Disaster Management Authority (NDMA) Support",Government
+011-24363260,"National Disaster Response Force (NDRF) Headquarters",Government
+9711077372,"NDRF Disaster Emergency Auxiliary Hotline",Government
+1915,"National Consumer Helpline (NCH)",Government
+1933,"MANAS National Narcotics Helpline",Government
+1073,"Road Accident Emergency Service",Government
+1800111363,"National Tourist Helpline",Government
+1363,"National Tourist Shortcode Support",Government
+1800110396,"PM Daksh National Helpline",Government
+1800112100,"FSSAI Food Safety Helpdesk",Government
+1075,"Central COVID-19 Health and Pandemic Helpline",Government
+1551,"Kisan Call Centre (Agriculture Advisory Support)",Government
+1964,"Central Vigilance Commission (CVC) Anti-Corruption Hotline",Government
+1060,"ORBO Organ Donation Centre - AIIMS Delhi",Government
+1097,"National AIDS Helpline",Government
+1066,"National Anti-Poison Centre - New Delhi",Government
+1072,"Railway Accident Emergency Services",Government
+14430,"Heart Attack Emergency Bike Ambulance - AIIMS/ICMR",Government
+1800116117,"National Poison Information Centre (NPIC)",Government
+155255,"Insurance Regulatory and Development Authority (IRDAI)",Government
+18004254732,"IRDAI Alternative Toll-Free Support",Government
+1267,"NDMC Regional Emergency Control Room - Delhi",Government
+14422,"Department of Telecommunications (DoT) Lost Phone Registry",Government
+14431,"DigiSaathi National Digital Payments Helpline",Government
+18008913333,"DigiSaathi Alternative Toll-Free Support",Government
+8928913333,"DigiSaathi WhatsApp Automated Assistance",Government
+1800110001,"Pradhan Mantri Jan Dhan Yojana National Support",Government
+18001801111,"PMJDY Alternative National Support Helpline",Government
+01206619540,"National Scholarship Portal Technical Helpdesk",Government
+18001800550,"Punjab State Government Helpline",Government
+18003302550,"Kapurthala Cleaning Issues Helpline",Government
+1905,"Uttarakhand Chief Minister Helpline",Government
+1076,"Doorstep Delivery Helpline Delhi",Government
+1031,"Anti Corruption Helpline",Government
+1071,"Air Accident Helpline",Government
+1950,"Voters Help Line",Government
+1912,"Odisha Electricity Issue Helpline",Government
+18001805522,"Tamil Nadu Anti Ragging complaints",Government
+18004250111,"Tamil Nadu Corona Tollfree Seniors/Disabilities",Government
+9499957575,"Tamil Nadu BANDHAM Helpline",Government
+1930,"National Cyber Crime Helpline",Police
+022-22621855,"Mumbai City Police Central Control Room Mainline",Police
+022-22621983,"Mumbai City Police Control Room Alternate Line",Police
+022-22620826,"Commissioner of Police Mumbai City Office",Police
+022-22633333,"Mumbai Police Women Assistance Helpline",Police
+022-24937755,"Mumbai Police Traffic Control Worli Hub",Police
+022-24942618,"Mumbai Police Anti-Corruption Bureau Mainline",Police
+0522-2390240,"Uttar Pradesh Police DGP Control Room Lucknow",Police
+0522-2390257,"Uttar Pradesh DGP Control Room Alternate Line",Police
+9454402508,"Uttar Pradesh DGP Control Room CUG Helpline",Police
+0522-2235752,"UP Police Recruitment & Promotion Board Helpline",Police
+9454404786,"UP Police Recruitment & Promotion Board CUG",Police
+0522-2729014,"UP Police CBCID Headquarters Lucknow",Police
+0522-2223318,"UP Police Mahila Sahayta Prakoshta Lucknow",Police
+0522-2390247,"UP Police Anti-Corruption Organization HQ",Police
+9454402484,"UP Police Anti-Corruption Org Control Room CUG",Police
+033-29673051,"Kolkata Police Cyber Cell North Division",Police
+033-29530101,"Kolkata Police Cyber Cell Central Division",Police
+033-29542052,"Kolkata Police Cyber Cell South Division",Police
+033-29673053,"Kolkata Police Cyber Cell East Suburban Division",Police
+033-29540254,"Kolkata Police Cyber Cell South East Division",Police
+033-29500079,"Kolkata Police Cyber Cell Port Division",Police
+033-24990199,"Kolkata Police Cyber Cell South Suburban Division",Police
+033-29561055,"Kolkata Police Cyber Cell South West Division",Police
+033-29580053,"Kolkata Police Cyber Cell East Division",Police
+6289655390,"Kolkata Police Cyber Cell Bhangar Division",Police
+7077798111,"Odisha State Cyber Crime Helpline",Police
+0671-2304834,"Odisha Police CID Crime Branch Cuttack",Police
+7030100000,"Goa Police Vigilance Helpline",Police
+080-22942349,"Karnataka Police Head Office Bengaluru Control Room",Police
+0172-2587529,"Haryana Crime Branch Panchkula Control Room",Police
+0755-2770278,"MP State Cyber Police Bhopal",Police
+022-26504008,"Maharashtra Police Economic Offences Wing Mumbai",Police
+9436082905,"Manipur Police Crime Branch / EOW SP",Police
+0364-2215622,"Meghalaya Police CID Headquarters Shillong",Police
+9485113997,"Meghalaya Police Crime Branch Emergency Mobile",Police
+0389-2334082,"Mizoram Police CID Crime Branch Aizawl",Police
+0370-2242891,"Nagaland Police Head Quarters Kohima Control Room",Police
+9436009007,"Nagaland Police HQ Nodal Officer Mobile",Police
+0141-2600123,"Rajasthan Police ATS & SOG Headquarters Jaipur",Police
+0141-2740580,"Rajasthan Police CID-CB Headquarters Jaipur",Police
+040-23242424,"Telangana Police Crime Investigation Department HQ",Police
+9440627693,"Telangana Police CID EOW Superintendent Mobile",Police
+0381-2304346,"Tripura Police Crime Branch Cyber Crime Agartala",Police
+9436123743,"Tripura Police Crime Branch Cyber Crime Mobile",Police
+0135-2651689,"Uttarakhand Police Special Task Force (STF) Dehradun",Police
+8859778859,"Uttarakhand Police STF Emergency Mobile",Police
+033-22505427,"West Bengal Cyber Crime Cell Kolkata Police Lalbazar",Police
+0191-2578901,"J&K Police Crime Branch Jammu HQ",Police
+0194-2471828,"J&K Police Crime Branch Kashmir HQ",Police
+011-23740599,"Delhi Police Economic Offences Wing Mandir Marg",Police
+011-23746694,"Delhi Police Cyber Crime Cell Mandir Marg",Police
+0413-2224061,"Puducherry Police CID Dumas Street Superintendent",Police
+9436040704,"Arunachal Pradesh Police HQ Crime Branch",Police
+0361-2468515,"Assam Police Bureau of Investigation & EOW Guwahati",Police
+0612-2217829,"Bihar Police Economic Offences Wing Patna HQ",Police
+0771-2285150,"Chhattisgarh Police CID HQ Raipur",Police
+9479190444,"Chhattisgarh Police CID Emergency Contact",Police
+9978408719,"Gujarat Police Cyber Crime Cell Ahmedabad",Police
+022-29272485,"Mumbai Police Aarey Police Station",Police
+022-26156309,"Mumbai Police Airport Police Station",Police
+022-26762001,"Mumbai Police Amboli Police Station",Police
+022-26831365,"Mumbai Police Andheri Police Station",Police
+022-26423122,"Mumbai Police Bandra Police Station",Police
+022-26504481,"Mumbai Police Bandra Kurla Complex Police Station",Police
+022-28930145,"Mumbai Police Borivali Police Station",Police
+022-26500478,"Mumbai Police Kurla Police Station",Police
+022-25954467,"Mumbai Police Bhandup Police Station",Police
+022-28676581,"Mumbai Police Charkop Police Station",Police
+022-25232044,"Mumbai Police Chembur Police Station",Police
+022-24050086,"Mumbai Police Chunabhatti Police Station",Police
+022-26304002,"Mumbai Police D. N. Nagar Police Station",Police
+022-28284024,"Mumbai Police Dahisar Police Station",Police
+022-25504292,"Mumbai Police Deonar Police Station",Police
+022-24691929,"Mumbai Police Dindoshi Police Station",Police
+022-25153543,"Mumbai Police Ghatkopar Police Station",Police
+022-28451828,"Mumbai Police Gorai Police Station",Police
+022-28721900,"Mumbai Police Goregaon Police Station",Police
+022-25562171,"Mumbai Police Govandi Police Station",Police
+022-28221672,"Mumbai Police Jogeshwari Police Station",Police
+022-26184308,"Mumbai Police Juhu Police Station",Police
+022-28050904,"Mumbai Police Kandivali Police Station",Police
+022-25782637,"Mumbai Police Kanjurmarg Police Station",Police
+022-28066158,"Mumbai Police Kasturba Police Station",Police
+022-26494977,"Mumbai Police Khar Police Station",Police
+022-26570877,"Mumbai Police Kherwadi Police Station",Police
+022-28402911,"Mumbai Police Kurar Police Station",Police
+022-28361324,"Mumbai Police MIDC Police Station",Police
+022-28677401,"Mumbai Police M.H.B. Colony Police Station",Police
+103,"Traffic Police Helpline",Police
+1095,"Regional Traffic Police Helpline",Police
+1090,"Regional Crime Stopper / Women & Sr. Citizen Hotline",Police
+1093,"Coastal Security Help Line",Police
+9962500500,"Tamil Nadu Railway Police Help Line",Police
+05222724009,"UP Police DGP Control Room Fax",Police
+9454402509,"UP DGP Control Room Alternate CUG Mobile I",Police
+9454402510,"UP DGP Control Room Alternate CUG Mobile II",Police
+05222235806,"UP Police Recruitment Board Fax",Police
+05622363304,"UP Police CBCID Agra Unit",Police
+05322466374,"UP Police CBCID Allahabad Unit",Police
+05812427358,"UP Police CBCID Bareilly Unit",Police
+05512200263,"UP Police CBCID Gorakhpur Unit",Police
+05122534344,"UP Police CBCID Kanpur Unit",Police
+05222721424,"UP Police CBCID Lucknow Unit",Police
+01212556266,"UP Police CBCID Meerut Unit",Police
+05422502854,"UP Police CBCID Varanasi Unit",Police
+05222321372,"UP Police CBCID Central Investigation Sector Lucknow",Police
+9454401988,"UP Police Anti Corruption Org Agra Unit",Police
+9454401650,"UP Police Anti Corruption Org Jhansi Unit",Police
+9454401899,"UP Police Anti Corruption Org Meerut Unit",Police
+9454401991,"UP Police Anti Corruption Org Task Force Unit",Police
+9454401987,"UP Police Anti Corruption Org Moradabad Unit",Police
+9454401900,"UP Police Anti Corruption Org Ayodhya Unit",Police
+9454401653,"UP Police Anti Corruption Org Bareilly Unit",Police
+9454401652,"UP Police Anti Corruption Org Gorakhpur Unit",Police
+9454401651,"UP Police Anti Corruption Org Lucknow Unit",Police
+9454401901,"UP Police Anti Corruption Org Varanasi Unit",Police
+9454401887,"UP Police Anti Corruption Org Kanpur Unit",Police
+05222390266,"UP Police Anti Corruption Org HQ Fax",Police
+9454400315,"UP Police Anti Corruption Org Supervisory Senior Mobile I",Police
+9454400431,"UP Police Anti Corruption Org Supervisory Senior Mobile II",Police
+08645-246600,"Andhra Pradesh Disaster Management Control Room",Government
+8257891310,"Arunachal Pradesh Disaster Management Control Room",Government
+0361-2237219,"Assam State Disaster Management Control Room",Government
+0612-2294204,"Bihar Disaster Management Control Room",Government
+0771-2221242,"Chhattisgarh Disaster Management Control Room",Government
+0832-2419550,"Goa Disaster Management Control Room",Government
+079-23251900,"Gujarat Disaster Management Control Room",Government
+0172-2545938,"Haryana Disaster Management Control Room",Government
+0177-2628940,"Himachal Pradesh Disaster Management Control Room",Government
+0651-2446923,"Jharkhand Disaster Management Control Room",Government
+080-22340676,"Karnataka State Disaster Management Control Room",Government
+0471-2778800,"Kerala Disaster Management Control Room",Government
+0755-2441419,"Madhya Pradesh Disaster Management Control Room",Government
+022-22027990,"Maharashtra State Disaster Management Control Room",Government
+0385-2443441,"Manipur Disaster Management Control Room",Government
+0364-2502098,"Meghalaya Disaster Management Control Room",Government
+0389-2342520,"Mizoram Disaster Management Control Room",Government
+0370-2291120,"Nagaland Disaster Management Control Room",Government
+0674-2534177,"Odisha Disaster Management Control Room",Government
+0172-2749901,"Punjab State Disaster Management Control Room",Government
+0141-2227296,"Rajasthan Disaster Management Control Room",Government
+03592-201145,"Sikkim Disaster Management Control Room",Government
+044-28593990,"Tamil Nadu State Disaster Management Control Room",Government
+040-23454088,"Telangana Disaster Management Control Room",Government
+381-2416045,"Tripura State Disaster Management Control Room",Government
+0522-2215219,"Uttar Pradesh Disaster Management Control Room",Government
+0135-2710334,"Uttarakhand Disaster Management Control Room",Government
+033-22143526,"West Bengal Disaster Management Control Room",Government
+03192-234287,"Andaman & Nicobar Disaster Management Control Room",Government
+0172-2704048,"Chandigarh Disaster Management Control Room",Government
+0260-2642106,"Dadra & Nagar Haveli Disaster Control Room",Government
+0191-2549100,"Jammu and Kashmir Disaster Management Control Room",Government
+01982-260887,"Ladakh Disaster Management Control Room",Government
+04896-262279,"Lakshadweep Disaster Management Control Room",Government
+011-23831077,"NCT of Delhi Disaster Management Control Room",Government
+0413-2253407,"Puducherry Disaster Management Control Room",Government
+18001234,"State Bank of India (SBI) Customer Care Mainline",Bank
+18002100,"SBI Customer Care Alternate Support",Bank
+1800112211,"SBI Helpline Toll-Free",Bank
+18004253800,"SBI National Auxiliary Support",Bank
+1800111109,"SBI Unauthorised Transaction Reporting Desk",Bank
+9449112211,"SBI Unauthorised Transaction Reporting Mobile Support",Bank
+080-26599990,"SBI Paid Customer Support Line",Bank
+022-22029456,"SBI Corporate Nodal Officer",Bank
+8008202020,"SBI UNHAPPY SMS Service",Bank
+0361-2237595,"SBI NRI Desk Guwahati (NE States)",Bank
+040-23466316,"SBI NRI Desk Telangana LHO",Bank
+040-23466294,"SBI NRI Desk Hyderabad",Bank
+0612-2219077,"SBI NRI Desk Patna (Bihar/Jharkhand)",Bank
+0172-4567535,"SBI NRI Desk Chandigarh LHO",Bank
+0755-2575974,"SBI NRI Desk Bhopal (MP/CG)",Bank
+011-23407397,"SBI NRI Desk New Delhi",Bank
+0522-2295499,"SBI NRI Desk Lucknow (UP)",Bank
+079-25506476,"SBI NRI Desk Ahmedabad",Bank
+080-25943152,"SBI NRI Desk Bangalore",Bank
+0471-2192355,"SBI NRI Desk Kerala & Lakshadweep",Bank
+022-67514147,"SBI NRI Desk Mumbai LHO (Goa/Mumbai)",Bank
+022-67514151,"SBI NRI Desk Maharashtra LHO",Bank
+0674-2392050,"SBI NRI Desk Bhubaneswar LHO",Bank
+044-28308465,"SBI NRI Desk Chennai (Tamil Nadu/Pondicherry)",Bank
+033-22131707,"SBI NRI Desk Kolkata",Bank
+0141-2256280,"SBI NRI Desk Jaipur (Rajasthan)",Bank
+040-23387200,"SBI NRI Desk Amaravati (Andhra Pradesh)",Bank
+07923320101,"SBI LHO Ahmedabad Grievance Cell",Bank
+040-23387350,"SBI LHO Amaravati Grievance Cell",Bank
+080-25943126,"SBI LHO Bengaluru Grievance Cell",Bank
+0755-2575226,"SBI LHO Bhopal Grievance Cell",Bank
+0674-2600682,"SBI LHO Bhubaneshwar Grievance Cell",Bank
+0172-4567423,"SBI LHO Chandigarh Grievance Cell",Bank
+044-28308688,"SBI LHO Chennai Grievance Cell",Bank
+0361-2237513,"SBI LHO Guwahati Grievance Cell",Bank
+040-23466513,"SBI LHO Hyderabad Grievance Cell",Bank
+0141-2256103,"SBI LHO Jaipur Grievance Cell",Bank
+9674710403,"SBI LHO Kolkata Grievance Cell Mobile",Bank
+033-22489333,"SBI LHO Kolkata Grievance Cell Landline",Bank
+0522-2295392,"SBI LHO Lucknow Grievance Cell Landline",Bank
+9076603495,"SBI LHO Lucknow Grievance Cell Mobile",Bank
+022-26445124,"SBI LHO Maharashtra Grievance Cell",Bank
+022-26445863,"SBI LHO Mumbai Metro Grievance Cell Landline",Bank
+011-23404124,"SBI LHO New Delhi Grievance Cell",Bank
+0612-2219469,"SBI LHO Patna Grievance Cell",Bank
+0471-2192666,"SBI LHO Thiruvananthapuram Grievance Cell",Bank
+18001800,"Punjab National Bank (PNB) Customer Support Mainline",Bank
+18002021,"PNB Customer Support Alternate",Bank
+01202490000,"PNB Paid / International Support Helpline",Bank
+18001802345,"PNB Credit Card Helpline",Bank
+01204616200,"PNB Credit Card Paid Hotline",Bank
+18001208800,"PNB Housing Finance Toll-Free Helpline",Bank
+011-23357174,"PNB Housing Finance Customer Support",Bank
+9264092640,"PNB WhatsApp Banking Service",Bank
+18001802223,"PNB Missed Call Balance Enquiry Toll Free",Bank
+01202303090,"PNB Balance Enquiry Paid Line",Bank
+5607040,"PNB SMS Complaint Number / Debit Card Hotlisting",Bank
+18005700,"Bank of Baroda (BoB) Personal Banking Support",Bank
+18005000,"BoB Customer Support Alternate Toll-Free",Bank
++917966296009,"BoB Domestic Callers Abroad Support",Bank
+18001027788,"BoB Dedicated PMJDY and FI Schemes Hotline",Bank
++917966296629,"BoB NRI International Support",Bank
+18001025627,"BoB Gift and Prepaid Card Dispute Desk",Bank
+8422009988,"BoB SMS Banking Helpline",Bank
+18001030,"Canara Bank Customer Support and Card Hotlisting",Bank
+18004250018,"Canara Bank Card PIN Generation Toll-Free",Bank
+1600108090,"Canara Bank Electronic Fraud Risk Management (EFRM)",Bank
+8886610360,"Canara Bank Missed Call Banking Service",Bank
+18003094001,"Canara Bank Shareholder Grievance Hotline",Bank
+080-22100250,"Canara Bank Company Secretary / Nodal Officer",Bank
+080-22104375,"Canara Bank Strategy & Resources CGM",Bank
+080-22249989,"Canara Bank CFO Office Bangalore",Bank
+080-22223174,"Canara Bank MD & CEO Secretariat Head Office",Bank
+1800222244,"Union Bank of India Customer Care",Bank
+1800208,"Union Bank of India ATM Card Blocking",Bank
+18008333,"Union Bank of India All-India Support Mainline",Bank
+18002333,"Union Bank of India Support Alternate I",Bank
+18008331,"Union Bank of India Support Alternate II",Bank
+18008332,"Union Bank of India Support Alternate III",Bank
+1800222243,"Union Bank of India Fraud and Dispute Reporting",Bank
+18004252407,"Union Bank of India Premium Account Support",Bank
+080-61817110,"Union Bank of India Charged NRI Support Line",Bank
+02244546567,"Union Bank of India Dedicated NRI Number",Bank
+180042500000,"Indian Bank Customer Support Mainline",Bank
+18001700,"Indian Bank Debit Card Emergency Block",Bank
+1800220229,"Bank of India (BoI) Customer Care",Bank
+18001031906,"BoI Card Hotlisting and Call Centre",Bank
+1800220088,"BoI Credit Card Emergency Dispute Desk",Bank
+18004251112,"BoI Debit Card Block Toll-Free",Bank
++917969241100,"BoI Dedicated NRI Support Hotline",Bank
+18002031911,"Central Bank of India Integrated Pensioners Helpline",Bank
+18003030,"Central Bank of India Customer Call Centre and Tech Help",Bank
+6364861866,"Central Bank of India WhatsApp Complaints Desk",Bank
++919967533228,"Central Bank of India Debit Card Block via SMS",Bank
+18001600,"HDFC Bank Phone Banking Support Mainline",Bank
+18002600,"HDFC Bank Phone Banking Alternate Support",Bank
+18002583838,"HDFC Bank Nodal Complaint Redressal Desk",Bank
+18002026161,"HDFC Bank Card Dispute and Grievance Desk",Bank
+18602676161,"HDFC Bank Card Dispute Paid Support Helpline",Bank
+18002586161,"HDFC Bank Prepaid Card and NetBanking Dispute Hub",Bank
+7308080808,"HDFC Bank SMS Banking and NetBanking Blocking",Bank
+18002703333,"HDFC Bank Balance Enquiry Missed Call Service",Bank
+18002703355,"HDFC Bank Mini Statement Missed Call Support",Bank
+18002703366,"HDFC Bank Cheque Book Missed Call Request",Bank
+022-61606160,"HDFC Bank International Travelers Support",Bank
+044-66004332,"HDFC Bank Credit Card support Chennai",Bank
+0484-4084332,"HDFC Bank Credit Card support Cochin",Bank
+0422-4384332,"HDFC Bank Credit Card support Coimbatore",Bank
+011-41514332,"HDFC Bank Credit Card support Delhi",Bank
+079-66004332,"HDFC Bank Credit Card support Ahmedabad",Bank
+080-66224332,"HDFC Bank Credit Card support Bangalore",Bank
+0172-2264332,"HDFC Bank Credit Card support Chandigarh",Bank
+040-66624332,"HDFC Bank Credit Card support Hyderabad",Bank
+0731-4074332,"HDFC Bank Credit Card support Indore",Bank
+0141-5114332,"HDFC Bank Credit Card support Jaipur",Bank
+033-22104332,"HDFC Bank Credit Card support Kolkata",Bank
+022-28564332,"HDFC Bank Credit Card support Mumbai",Bank
+020-66034332,"HDFC Bank Credit Card support Pune",Bank
+66003333,"HDFC Bank Debit Card Phonebanking Chennai",Bank
+4083333,"HDFC Bank Debit Card Phonebanking Cochin",Bank
+18003453333,"HDFC Bank Debit Card Phonebanking Assam/Cochin Alt",Bank
+2233333,"HDFC Bank Debit Card Phonebanking Delhi",Bank
+9890603333,"HDFC Bank Debit Card Phonebanking Goa",Bank
+66623333,"HDFC Bank Debit Card Phonebanking Ahmedabad",Bank
+9945863333,"HDFC Bank Debit Card Phonebanking Karnataka",Bank
+9895663333,"HDFC Bank Debit Card Phonebanking Kerala",Bank
+22103838,"HDFC Bank Debit Card Phonebanking Kolkata",Bank
+18001080,"ICICI Bank Customer Care and Dispute Redressal",Bank
+18604195555,"Axis Bank Customer Care and Emergency Support",Bank
+18605005555,"Axis Bank Loan and Financial Products Support",Bank
+18001035577,"Axis Bank Debit Card Emergency Hotlisting",Bank
++91-22-67987700,"Axis Bank Card Dispute and Global Helpline",Bank
++914067174100,"Axis Bank Overseas Forex Card Support",Bank
+18552055577,"Axis Bank USA Toll Free",Bank
+08081785040,"Axis Bank UK Toll Free",Bank
+8001206355,"Axis Bank Singapore Toll Free",Bank
+18554360726,"Axis Bank Canada Toll Free",Bank
+1800153861,"Axis Bank Australia Toll Free",Bank
+800035703218,"Axis Bank UAE Toll Free",Bank
+8008500000,"Axis Bank Saudi Arabia Toll Free",Bank
+00800100348,"Axis Bank Qatar Toll Free",Bank
+18004100,"Kotak Mahindra Bank Customer Support Mainline",Bank
+18002090000,"Kotak Mahindra Bank 24x7 Fraud Reporting Helpline",Bank
+18002707300,"Kotak Mahindra Bank Insta Balance Service",Bank
++912262042001,"Kotak Mahindra Bank Global NRI Support",Bank
+18002098800,"Kotak Life Insurance Dedicated Support",Bank
+18002664545,"Kotak General Insurance Customer Support",Bank
+18002099191,"Kotak Securities Trading Support Helpline",Bank
+18602677777,"IndusInd Bank Customer Care Mainline (India)",Bank
++912268577777,"IndusInd Bank International Support Line",Bank
+022-42207777,"IndusInd Bank Premium and Credit Card Global Helpline",Bank
+022-44066666,"IndusInd Bank All Products Global Support",Bank
+180030010000,"IndusInd Bank BC Customer Service I",Bank
+180059910000,"IndusInd Bank BC Customer Service II",Bank
+18005726000,"IndusInd Bank BC Customer Service III",Bank
+18002669945,"IndusInd Bank Micro Finance Support Desk",Bank
+18002660447,"IndusInd Bank Grievance Redressal Toll-Free",Bank
+08000478670,"IndusInd Bank UK Toll Free Support",Bank
+8000183019,"IndusInd Bank UAE Toll-Free Helpline",Bank
+18337666683,"IndusInd Bank Canada Toll-Free Support",Bank
+1800317547,"IndusInd Bank Australia Toll-Free Support",Bank
+18001200,"Yes Bank Customer Care and Debit Card Assistance",Bank
+18602101200,"Yes Bank Card Queries and General Phone Banking",Bank
+18001031212,"Yes Bank Credit Card Toll-Free Support",Bank
+18001036000,"Yes Bank Premium Cards and YES First Support",Bank
+18001023357,"Yes Bank Corporate Client Support and CMS Helpdesk",Bank
++912250795101,"Yes Bank Global Support Desk",Bank
+18333800149,"Yes Bank USA Support Toll Free",Bank
+18334910559,"Yes Bank Canada Support Toll Free",Bank
+8000489153,"Yes Bank UK Support Toll Free",Bank
+800035702510,"Yes Bank UAE Support Toll Free",Bank
++912249350000,"Yes Bank Credit Card Outside India Charged Line",Bank
++912250919800,"Yes Bank Credit Card Support India Landline I",Bank
++912265079800,"Yes Bank Credit Card Support India Landline II",Bank
++912250795173,"Yes Bank General Inquiries Corporate Line I",Bank
++912250795174,"Yes Bank General Inquiries Corporate Line II",Bank
+9840909000,"Yes Bank SMS Banking Emergency Support",Bank
++918291201200,"Yes Bank WhatsApp Banking Portal",Bank
+1600413340,"Yes Bank Dedicated Outbound Transaction Verification",Bank
+18004251199,"Federal Bank Customer Care Mainline",Bank
+18004201199,"Federal Bank Customer Support Alternate",Bank
+0484-2630994,"Federal Bank Overseas Call Center Support I",Bank
+0484-2630995,"Federal Bank Overseas Call Center Support II",Bank
+080-61991199,"Federal Bank Overseas Call Center Support III",Bank
+080-47485490,"Fi Money Fintech Partner Customer Support",Bank
+8655055086,"Jupiter Money Fintech Partner Customer Support",Bank
+18002683111,"OneCard Credit Card Customer Support",Bank
+1800-258-5616,"Paisabazaar Support Helpline",Bank
+1800-296-1199,"Scapia Credit Card Support Helpline",Bank
+1800-268-1980,"Bajaj Finserv Partner Support Desk",Bank
+0120-5083345,"Paytm Loan Distribution Redressal Desk",Bank
+18004251809,"South Indian Bank Toll-Free Customer Care",Bank
+18008910,"UCO Bank Customer Support Mainline",Bank
+18004254445,"Indian Overseas Bank Toll-Free Customer Care",Bank
+180010888,"IDFC FIRST Bank Customer Care",Bank
++912262327777,"RBL Bank Customer Care",Bank
+18004253990,"Indel Money Limited Customer Care",Bank
+18004444,"BSNL Fiber and Broadband Support",Telecom
+1503,"BSNL GSM Support Shortcode",Telecom
+18001801503,"BSNL GSM Support from Alternative Networks",Telecom
+1502,"BSNL WLL and CDMA Support Shortcode",Telecom
+18001801502,"BSNL WLL Support from Alternative Networks",Telecom
+18004257007,"BSNL Enterprise Services Support",Telecom
+9482157007,"BSNL Enterprise Support Other Operators",Telecom
+18004251957,"BSNL Leased Line Call Centre",Telecom
+121,"Airtel Customer Support Shortcode",Telecom
+198,"Airtel Complaints Toll-Free Shortcode",Telecom
+12150,"Airtel DTH Support Helpline",Telecom
+18001036065,"Airtel Support calling from Non-Airtel Networks",Telecom
+180023400,"Airtel Subscriber Assistance Line",Telecom
+9810012345,"Airtel Priority Support from Alternative Networks",Telecom
+18008899999,"Reliance Jio Customer Support",Telecom
+18008969999,"Reliance JioHome Fiber Support",Telecom
+199,"Reliance Jio Mobile Queries Shortcode",Telecom
++917018899999,"Reliance Jio Global Overseas Support Desk",Telecom
+18008899444,"JioBusiness Solutions New User Desk",Telecom
+18008899333,"JioBusiness Solutions Enterprise Care",Telecom
+6000860008,"JioHome Automated WhatsApp Service",Telecom
+199,"Vi (Vodafone Idea) Enquiries circle shortcode",Telecom
+198,"Vi Service Complaints circle shortcode",Telecom
++919885098850,"Vi Global International Roaming Helpline",Telecom
+9654297000,"Vi WhatsApp Customer Support",Telecom
+155223,"Vi VAS Deactivation Hotline",Telecom
+1909,"Vi Do Not Disturb (DND) Registry shortcode",Telecom
+1925,"Vi Data Service Control shortcode",Telecom
+59059,"Vi Tele-Verification Service",Telecom
+18001234567,"Vi Mobile Number Portability Helpline",Telecom
+55666,"Vi COCP and Enterprise Support internal line",Telecom
+9920055666,"Vi Enterprise Customer Support long-code",Telecom
+1800123123123,"Vi Business Toll-Free Support",Telecom
++917966714000,"Vodafone Idea Limited Gandhinagar Corporate Office",Telecom
+9891012345,"Vi Delhi Circle Customer Support",Telecom
+8744000198,"Vi Delhi Circle Complaints Desk",Telecom
+9887012345,"Vi Rajasthan Circle Customer Support",Telecom
+9887010198,"Vi Rajasthan Circle Complaints Desk",Telecom
+9814012345,"Vi Punjab Circle Customer Support",Telecom
+9781500198,"Vi Punjab Circle Complaints Desk",Telecom
+9812012345,"Vi Haryana Circle Customer Support",Telecom
+8684000198,"Vi Haryana Circle Complaints Desk",Telecom
+9882012345,"Vi Himachal Pradesh Circle Customer Support",Telecom
+9882900198,"Vi Himachal Pradesh Circle Complaints Desk",Telecom
+9086012345,"Vi Jammu & Kashmir Circle Customer Support",Telecom
+9086046198,"Vi Jammu & Kashmir Circle Complaints Desk",Telecom
+9889012345,"Vi UP East Circle Customer Support",Telecom
+8576000198,"Vi UP East Circle Complaints Desk",Telecom
+9837012345,"Vi UP West Circle Customer Support",Telecom
+8941000198,"Vi UP West Circle Complaints Desk",Telecom
+9088012345,"Vi Kolkata Circle Customer Support",Telecom
+9088100198,"Vi Kolkata Circle Complaints Desk",Telecom
+9093012345,"Vi Rest of Bengal Circle Customer Support",Telecom
+9093100198,"Vi Rest of Bengal Circle Complaints Desk",Telecom
+9085012345,"Vi Assam Circle Customer Support",Telecom
+9085000198,"Vi Assam Circle Complaints Desk",Telecom
+9089012345,"Vi NESA Circle Customer Support",Telecom
+9089000198,"Vi NESA Circle Complaints Desk",Telecom
+9090012345,"Vi Orissa Circle Customer Support",Telecom
+9090000198,"Vi Orissa Circle Complaints Desk",Telecom
+9708012345,"Vi Bihar Circle Customer Support",Telecom
+9708000198,"Vi Bihar Circle Complaints Desk",Telecom
+9848012345,"Vi Andhra Pradesh Circle Customer Support",Telecom
+9848009198,"Vi Andhra Pradesh Circle Complaints Desk",Telecom
+9844012345,"Vi Karnataka Circle Customer Support",Telecom
+9844000198,"Vi Karnataka Circle Complaints Desk",Telecom
+9092012345,"Vi Tamil Nadu Circle Customer Support",Telecom
+9092000198,"Vi Tamil Nadu Circle Complaints Desk",Telecom
+9847012345,"Vi Kerala Circle Customer Support",Telecom
+9947000198,"Vi Kerala Circle Complaints Desk",Telecom
+9826012345,"Vi Madhya Pradesh Circle Customer Support",Telecom
+9826000198,"Vi Madhya Pradesh Circle Complaints Desk",Telecom
+9702012345,"Vi Mumbai Circle Customer Support",Telecom
+9702000198,"Vi Mumbai Circle Complaints Desk",Telecom
+9824012345,"Vi Gujarat Circle Customer Support",Telecom
+9824000198,"Vi Gujarat Circle Complaints Desk",Telecom
+9822012345,"Vi Maharashtra & Goa Circle Customer Support",Telecom
+9822000198,"Vi Maharashtra & Goa Circle Complaints Desk",Telecom

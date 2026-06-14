@@ -1,0 +1,984 @@
+transcript,label,category
+"Sir, bank se bol raha hoon, aapke account se abhi 50,000 debit hone ka attempt hua hai, rokne ke liye turant OTP bataye.",fraud,OTP Scam
+"Mam, aapka debit card block ho gaya hai, naya card issue karne ke liye 6-digit OTP confirm karna hoga, jaldi bataye.",fraud,OTP Scam
+"Hello, this is HDFC credit card department. We noticed a 45,000 INR transaction on Amazon; if not you, share the OTP to cancel.",fraud,OTP Scam
+"Aapke Paytm wallet se 10,000 transfer rukwane ke liye OTP bataye, abhi SMS aaya hoga.",fraud,OTP Scam
+"Namaste, main Google Pay support se. Aapka UPI ID hack ho gaya hai, protection ke liye OTP bhej raha hoon, woh confirm karein.",fraud,OTP Scam
+"PhonePe team calling. Aapke account mein 2000 cashback aaya hai, claim code ke liye OTP bataye.",fraud,OTP Scam
+"Ma'am, your Visa card has been used for a suspicious purchase of 80,000 at a jewellery store. To block, please read the OTP sent to your mobile.",fraud,OTP Scam
+"Flipkart delivery ke liye OTP verification pending hai. Aapka order dispatch ruka hai, OTP bataye taaki hum aage badh sakein.",fraud,OTP Scam
+"Aadhar linking ke liye bank se OTP aaya hoga, woh confirm karein, nahi to account service band ho jayegi.",fraud,OTP Scam
+"Good evening, I am calling from Axis Bank fraud monitoring. A login from an unknown device was detected. Share the OTP to secure your netbanking.",fraud,OTP Scam
+"LIC policy bonus claim ke liye ek OTP generate hua hai, woh jaldi bataye, nahi to bonus forfeit ho jayega.",fraud,OTP Scam
+"Aapke RuPay card ko platinum upgrade kar rahe hain, activation ke liye abhi OTP do jo SMS aaya hai.",fraud,OTP Scam
+"Mobile tower department se, aapka 4G SIM band karke 5G activate karenge, verification OTP bataye.",fraud,OTP Scam
+"Vodafone customer care, aapki outgoing call details verify karni hai, aapko jo 8-digit code mila hai bataaye.",fraud,OTP Scam
+"Dear taxpayer, Income Tax e-filing verification: an OTP has been sent to your registered mobile. Share it to complete the process immediately.",fraud,OTP Scam
+"Gas agency subsidy link ke liye OTP chahiye, abhi mobile par aaya hai kya? Batao.",fraud,OTP Scam
+"UPI payment reverse ho gayi, refund ke liye OTP dijiye jo aapko abhi bheja gaya hai.",fraud,OTP Scam
+"Main IT cell se bol raha hoon, Aadhaar card details ke verification ke liye OTP puchh raha hoon, bhej diya hai.",fraud,OTP Scam
+"Aapke SBI credit card ke reward points redeem karne ke liye OTP required hai. Please share the 6-digit code.",fraud,OTP Scam
+"Bank of Baroda se, aapka fixed deposit maturity ke liye OTP authentication chahiye, turant bataye.",fraud,OTP Scam
+"Hello, aapke mutual fund portfolio se redemption request aayi hai, verify ke liye OTP chahiye.",fraud,OTP Scam
+"IDBI Bank se bol raha hoon, aapke account ko DBT scheme se link karne ke liye OTP batao.",fraud,OTP Scam
+"PNB: aapka KCC loan account verify ke liye OTP dijiye, jo aapke phone par aaya hai.",fraud,OTP Scam
+"Online SBI: internet banking password reset ke liye OTP verification hai, abhi bataye.",fraud,OTP Scam
+"Main Canara Bank se, aapke PPF account se partial withdrawal ke liye OTP generate kiya hai, confirm karein.",fraud,OTP Scam
+"Sir, aapke post office savings account ke nomination change ke liye OTP aaya hai, bataaye.",fraud,OTP Scam
+"Indian Bank: aapka education loan sanction ke liye OTP authentication, abhi SMS check karein aur bataaye.",fraud,OTP Scam
+"RBI guidelines ke tahat recurring deposit mandate ke liye OTP bheja gaya hai, woh code dijiye.",fraud,OTP Scam
+"Aapke demat account se shares sell order execute hua hai, confirmation ke liye OTP bataye.",fraud,OTP Scam
+"Hello, aapka KVB savings account inactive category mein daala gaya, activate karne ke liye OTP required.",fraud,OTP Scam
+"Good morning, this is your bank relationship manager. We are offering a pre-approved home loan, to proceed share the OTP just sent.",fraud,OTP Scam
+"Mam, aapke credit card annual fee reversal ke liye OTP confirmation chahiye, batayein.",fraud,OTP Scam
+"Sir, your recent transaction of 2 lakh has been flagged, to release funds share the OTP now.",fraud,OTP Scam
+"Bank of India: Aapka cash credit limit renewal ke liye OTP bheja hai, verify karein.",fraud,OTP Scam
+"Hello, this is Visa global security. Your card has been added to Apple Pay. If you didn't authorize, share the OTP to block.",fraud,OTP Scam
+"Mam, aapki UPI ID ke through multiple small transactions detect hue hain, block karne ke liye OTP bataye.",fraud,OTP Scam
+"Main NPCI se, aapka BHIM app verification ke liye OTP dijiye, aapke mobile par bheja gaya hai.",fraud,OTP Scam
+"Dear customer, your Amazon Pay balance is being transferred, to stop this please share the OTP immediately.",fraud,OTP Scam
+"Aapka Jio prepaid number postpaid mein badal rahe hain, conversion ke liye OTP forward karein.",fraud,OTP Scam
+"Sir, aapne abhi justdial se contact number liya, uski verification ke liye OTP bataye.",fraud,OTP Scam
+"Kotak 811 account reactivation: aapko OTP bheja hai, woh bataayein.",fraud,OTP Scam
+"Aapki gadi ke insurance claim processing ke liye OTP chahiye, abhi SMS kiya hai.",fraud,OTP Scam
+"Hello, from Paytm postpaid team. Your limit increase verification, OTP aaya hoga, share karein.",fraud,OTP Scam
+"Sir, aapke E-wallet se 5000 debit rokne ke liye OTP dena hoga, abhi.",fraud,OTP Scam
+"ICICI Prudential: policy surrender ke liye OTP required. Please share.",fraud,OTP Scam
+"Dear user, your Google Pay account has been temporarily locked due to suspicious activity. Provide the OTP to unlock.",fraud,OTP Scam
+"Main Indian post payment bank se, aapke digital savings account ke KYC ke liye OTP chahiye.",fraud,OTP Scam
+"Aapka SBI YONO app activation pending hai, OTP confirm karein.",fraud,OTP Scam
+"Hello, Ma'am, aapne abhi jo BSNL recharge kiya, woh fail ho gaya, refund ke liye OTP bataye.",fraud,OTP Scam
+"Sir, we are updating your bank's IFSC code mapping, for verification please read out the OTP.",fraud,OTP Scam
+"Aapke PAN card se link bank account verify karna hai, OTP bataiye.",fraud,OTP Scam
+"Namaste, main Airtel store se. Aapka 5G SIM activate karne ke liye OTP puch raha hoon.",fraud,OTP Scam
+"Mam, aapke electricity department ke portal par registration ke liye OTP aaya hai, bataaye.",fraud,OTP Scam
+"Sir, aapke PF account se advance claim ke liye OTP verify karna hai.",fraud,OTP Scam
+"Hello, this is from the passport office. Your appointment reschedule verification requires the OTP sent.",fraud,OTP Scam
+"Aapke GST registration ke liye OTP authentication chahiye, abhi batao.",fraud,OTP Scam
+"Main IFFCO Tokio se, aapka motor insurance renew ke liye OTP bataaye.",fraud,OTP Scam
+"Sir, aapke credit card EMI conversion ke liye OTP chahiye, SMS aaya hoga.",fraud,OTP Scam
+"Bank of Maharashtra: Aapke current account me large deposit hua, verify ke liye OTP bataye.",fraud,OTP Scam
+"Hello, this is from IRCTC. Your tatkal booking is on hold; share the OTP to confirm.",fraud,OTP Scam
+"Mam, aapka LPG connection transfer ke liye OTP dijiye.",fraud,OTP Scam
+"Sir, aapne abhi jo OLX pe phone dala uska verification OTP aaya hai, woh batao.",fraud,OTP Scam
+"Aapke RTO driving license renewal ke liye OTP authentication, bataaye.",fraud,OTP Scam
+"Hello, I am calling from BharatPe. To activate your soundbox, share the OTP.",fraud,OTP Scam
+"Sir, your bank locker operation requires OTP confirmation, please tell the code.",fraud,OTP Scam
+"Main Swiggy delivery support se, aapka order cancel ho gaya, refund ke liye OTP dena hoga.",fraud,OTP Scam
+"Mam, aapke freecharge wallet se 1000 debit ka attempt, block ke liye OTP bataye.",fraud,OTP Scam
+"Sir, your Axis Forex card reload requires OTP, please share.",fraud,OTP Scam
+"Punjab National Bank: aapka Sukanya Samriddhi account update ke liye OTP bhej rahe hain.",fraud,OTP Scam
+"Hello, this is the DigiLocker team. Your account linking requires OTP. Please tell.",fraud,OTP Scam
+"Aapke SBI credit card se international lounge access ke liye OTP generate hua hai, bataaye.",fraud,OTP Scam
+"Main Federal Bank, aapka NRI account transaction verify ke liye OTP chahiye.",fraud,OTP Scam
+"Dear customer, your bank KYC is expiring. Click on the link http://kyc-update-sbi.in. Immediate action required.",fraud,KYC Scam
+"Aapka SBI account KYC complete nahi hua hai. 24 ghante mein block ho jayega. Link pe jaakar update karein: http://sbi-kyc.co.",fraud,KYC Scam
+"Namaste, main ICICI Bank se bol raha hoon. Aapke account ke documents expire ho gaye hain. Link bhej raha hoon, use open karein aur PAN upload karein.",fraud,KYC Scam
+"Hello, HDFC Bank alert: Your KYC was incomplete. Please complete by visiting http://hdfcverifiy.com to avoid debit freeze.",fraud,KYC Scam
+"Sir, aapka PM Kisan Yojana account KYC due hai. Link bhej raha hoon, jaldi update karein varna kist ruk jayegi.",fraud,KYC Scam
+"Mam, Aapka demat account reactivate karne ke liye KYC zaroori hai. SMS mein link click karein.",fraud,KYC Scam
+"Alert: Your Paytm wallet KYC incomplete. Upload documents at http://paytm-e-kyc.com. Or wallet will be suspended.",fraud,KYC Scam
+"Kotak Mahindra Bank: Aapke account ko PMLA guidelines ke tahat verify karna hai. Diye gaye link par KYC form bharein.",fraud,KYC Scam
+"PhonePe: Your KYC verification pending. For uninterrupted UPI, verify at http://phonepe-verify.in.",fraud,KYC Scam
+"Aapka gas connection KYC karna hai. Nahi to subsidy band ho jayegi. Link par click karein: http://gas-kyc-update.in.",fraud,KYC Scam
+"Sir, aapne jo loan apply kiya uska KYC pending hai. Link se documents upload karein, nahi to reject ho jayega.",fraud,KYC Scam
+"Telecom department: Aapka mobile number link KYC complete karein. Link: http://simkyc.in. 2 hours me number band ho sakta hai.",fraud,KYC Scam
+"IRCTC account KYC update: Dear passenger, your account will be deactivated. Click http://irctc-kyc.com to update.",fraud,KYC Scam
+"Aapki SBI credit card limit badhane ke liye KYC update karein. Link bhej raha hoon.",fraud,KYC Scam
+"Mutual Fund KYC: Aapki SIP band ho jayegi agar KYC verify na kiya. Link: http://mf-kyc-update.co.",fraud,KYC Scam
+"UPI se related new RBI rule ke anusar KYC karvana hoga. Link: http://rbi-upi-kyc.in. Ignore karne par UPI block.",fraud,KYC Scam
+"Aapka Aadhaar se bank link KYC pending hai. SMS mein diye link par jayein.",fraud,KYC Scam
+"Sir, Aapke salary account ke liye annual KYC mandatory hai. HR ne request bheji hai. Link open karein.",fraud,KYC Scam
+"Bank of Baroda KYC cell: Aapki recent transaction KYC limit cross kar gayi, re-kyc ke liye link click karein.",fraud,KYC Scam
+"Mam, aapke minor account ko guardian KYC update karna hoga, link SMS kiya hai.",fraud,KYC Scam
+"Dear customer, your Central Bank of India account KYC records are incomplete. Visit http://cbi-kyc-update.com.",fraud,KYC Scam
+"Punjab & Sind Bank: KYC renewal ke liye aapki digital signature upload karein link par.",fraud,KYC Scam
+"Aapka Indian Overseas Bank NRE account KYC expire hone wala hai, link pe jaakar selfie upload karein.",fraud,KYC Scam
+"Hello, aapka UCO Bank pension account KYC due hai, otherwise pension ruk jayegi, link diya hai.",fraud,KYC Scam
+"IDBI Bank: aapka current account KYC verification incomplete, http://idbi-kyc.in par documents bhejein.",fraud,KYC Scam
+"Sir, from Karur Vysya Bank: Your KYC update is mandatory as per RBI circular. Link: http://kvb-kyc.co.",fraud,KYC Scam
+"Dear sir, aapka South Indian Bank account KYC verify nahi ho pa raha, link se update karein.",fraud,KYC Scam
+"Aapke Union Bank account ki KYC last date 31 July hai, nahi to account freeze. Link: http://unionbank-kyc.in.",fraud,KYC Scam
+"Mam, your DBS Bank savings account KYC pending, please update via http://dbs-kyc-verify.com.",fraud,KYC Scam
+"Hello, from Bank of Maharashtra KYC desk: aapke account me Aadhaar seeding ke liye KYC chahiye, link bhejein.",fraud,KYC Scam
+"Aapka Yes Bank credit card KYC 3 din me expire, renew ke liye http://yesbankkyc.co open karein.",fraud,KYC Scam
+"Dear customer, your RBL Bank KYC has expired. To continue net banking, click http://rbl-kyc-update.in.",fraud,KYC Scam
+"ICICI Bank: we noticed your KYC documents are outdated. For video KYC, click the link in SMS.",fraud,KYC Scam
+"Aapka Federal Bank ApnaCash account KYC mandatory, nahi to balance withdraw nahi kar sakte, link diya.",fraud,KYC Scam
+"Sir, your IndusInd Bank credit card application KYC is pending, complete immediately at http://indusind-kyc.com.",fraud,KYC Scam
+"Namaste, Bandhan Bank: Aapke savings account ka KYC due date nikal gayi, reactivate ke liye link par jayein.",fraud,KYC Scam
+"Aapka City Union Bank account KYC verification ke liye OTP aur link bheja, jaldi karein.",fraud,KYC Scam
+"J&K Bank: KYC update nahi karne par aapka CC limit block ho sakta hai, http://jkbank-kyc.in.",fraud,KYC Scam
+"Hello, SBM Bank India: Your NRI account re-KYC is due. Click http://sbm-kyc-update.com.",fraud,KYC Scam
+"Aapke IDFC First Bank savings account ki KYC expire ho gayi, active karne ke liye link open karein.",fraud,KYC Scam
+"Central Bank: PMJDY account KYC verification ke liye aapko mobile link mila hoga, usse open karein.",fraud,KYC Scam
+"Standard Chartered: Your KYC status shows pending. Without update, international transactions will be blocked. Link: http://sc-kyc.co.",fraud,KYC Scam
+"Aapka HSBC India account dormant ho gaya, activate ke liye KYC process karein link par.",fraud,KYC Scam
+"Deutsche Bank India: KYC refresh ke liye SMS mein link aaya hai, please click.",fraud,KYC Scam
+"Sir, aapko Gujarat State Co-op Bank se KYC update ka message aaya hoga, ignore mat karein.",fraud,KYC Scam
+"Mam, aapka Fincare Small Finance Bank account KYC pending, link se eKYC complete karein.",fraud,KYC Scam
+"Aapke AU Small Finance Bank wallet KYC incomplete, http://aubank-kyc.in par documents upload karein.",fraud,KYC Scam
+"Equitas Bank: your KYC update is due, otherwise account will be put on hold. Link in SMS.",fraud,KYC Scam
+"Hello, main Ujjivan SFB se, aapki KYC documents expire ho chuke, naye upload karein link par.",fraud,KYC Scam
+"Dear customer, Suryoday Bank: KYC verification for your FD renewal is pending. http://suryoday-kyc.co.",fraud,KYC Scam
+"Aapka ESAF Small Finance Bank account KYC abhi tak complete nahi hua, jaldi karein link se.",fraud,KYC Scam
+"North East SF Bank: Aapke current account KYC due, block se pehle http://nesfb-kyc.in open karein.",fraud,KYC Scam
+"Shivalik Bank: re-KYC ke liye aapko mobile par link bheja, use click karein.",fraud,KYC Scam
+"Mai Flipkart delivery boy bol raha hoon, aapka package payment UPI se karna hai. QR code scan karein aur PIN daalein.",fraud,UPI Scam
+"Hello, aapne OLX pe sofa becha? Buyer ne payment kar diya, aapko UPI collect request accept karni hai. Accept karein.",fraud,UPI Scam
+"Bijli bill payment fail ho gayi, dobara karein. Maine UPI collect request bheji, accept karein.",fraud,UPI Scam
+"Mai customer support se, order refund process ho raha hai. UPI app mein pay option pe jaakar request accept karo.",fraud,UPI Scam
+"Namaste, bank se. Aapke account mein 5000 cashback credit hua. Claim ke liye is UPI ID ko 1 rupee send karein, instantly 10000 wapas.",fraud,UPI Scam
+"Google Pay lucky draw: you won 10,000. Verification ke liye ₹1 UPI karein is ID pe, don't worry refund ho jayega.",fraud,UPI Scam
+"Sir, credit card bill payment ke liye ek UPI mandate set karna hai. QR code scan karein aur PIN enter karein.",fraud,UPI Scam
+"Main Amazon seller, aapka return pickup aaj hoga, first shipping label charge ₹50 UPI se karna hai, ID bhej raha hoon.",fraud,UPI Scam
+"Loan EMI due hai, delay charge bachane ke liye immediately is UPI ID par transfer karein.",fraud,UPI Scam
+"KYC verify ke liye aapko UPI se token amount transfer karna hoga, amount wapas aa jayega. ID bhej raha hoon.",fraud,UPI Scam
+"Sir, insurance premium payment UPI fail dikhi, phir se karein is QR code se.",fraud,UPI Scam
+"Property tax department se, aapne tax pay kiya? UPI se verify karein: is link par jaakar payment karein.",fraud,UPI Scam
+"Fastag recharge nahi ho paaya, recharge ke liye UPI ID: fastagpay@upi. Abhi karein.",fraud,UPI Scam
+"Hello, aapne phonepe se request bheji thi? Accept karlo, maine kar diya. 2500 ka hai. PIN dalo.",fraud,UPI Scam
+"Loan repayment UPI: aapki personal loan EMI UPI se pay karein. Link bhej rahe hain, open karke PIN daalein.",fraud,UPI Scam
+"Gas agency se, cylinder booking payment pending, UPI ID par amount send karein varna booking cancel.",fraud,UPI Scam
+"Sir, aapne jo online payment kiya woh double credit ho gaya, return ke liye UPI request accept karein.",fraud,UPI Scam
+"Income Tax refund ₹15,000 aaya hai, claim ke liye UPI app se ₹500 verification charge pay karein is ID pe.",fraud,UPI Scam
+"Aapka PhonePe lucky gift: ₹2000 cash. Redeem ke liye QR scan karein aur UPI PIN enter karein.",fraud,UPI Scam
+"Namaste, main SBI reward team. Aapke reward points ke against cashback ke liye UPI collect request bheji hai, accept karein.",fraud,UPI Scam
+"Mam, aapki policy ki bonus amount credit ke liye UPI verification charge ₹500 is number par karein.",fraud,UPI Scam
+"Hello, main Airtel Thanks se, aapko free 1-year Hotstar subscription, activation ke liye UPI se ₹1 pay karein.",fraud,UPI Scam
+"Sir, OLX ad ke liye featured listing charge ₹300 UPI se lena hai, qr code bheja hai.",fraud,UPI Scam
+"Aapke JioFiber bill payment ke liye UPI auto-debit set karna hai, accept request now.",fraud,UPI Scam
+"Main Delhi Jal Board se, water bill correction ke liye UPI ID par ₹150 fee pay karein.",fraud,UPI Scam
+"Hello, I'm from IRCTC, your waitlisted ticket confirmed, balance payment UPI se karein, link bheja.",fraud,UPI Scam
+"Mam, aapne jo SBI credit card apply kiya, joining fee ₹500 UPI se lena hai, ID diya.",fraud,UPI Scam
+"Sir, aapke mutual fund SIP start karne ke liye first installment UPI karein is QR se.",fraud,UPI Scam
+"Main TATA Power se, aapki deposit refund UPI se hogi, pehle verification ke liye ₹10 bhejein.",fraud,UPI Scam
+"Hello, your COVID vaccine certificate download ke liye UPI convenience fee ₹50 dijiye.",fraud,UPI Scam
+"Aapka BSNL FTTH connection installation ke liye advance UPI payment link bhej raha hoon, click karein.",fraud,UPI Scam
+"Main Reliance Fresh se, aapki home delivery order confirmation ke liye UPI token amount loonga.",fraud,UPI Scam
+"Sir, aapne jo second-hand car bechi, buyer ne token UPI se bheja, aapko accept karna hai.",fraud,UPI Scam
+"Namaste, aapke UAN se PF nikasi ke liye processing fee UPI se collect kar rahe hain.",fraud,UPI Scam
+"Hello, this is Uber support. Your pending ride payment failed, pay now via UPI collect request.",fraud,UPI Scam
+"Ma'am, Zomato delivery ke liye payment error aaya, redo UPI payment, qr code ye raha.",fraud,UPI Scam
+"Aapke phone ka insurance claim approve hua, claim processing fee UPI se pay karo is ID pe.",fraud,UPI Scam
+"Main MCD se, aapki property tax mai rebate ke liye UPI request accept karo.",fraud,UPI Scam
+"Hello, I am from DigiLocker, your account upgrade ke liye UPI fee ₹100 bhejo.",fraud,UPI Scam
+"Sir, aapke Kisan credit card ka renewal fee UPI se jama karna hai, ID bhej raha hoon.",fraud,UPI Scam
+"Mam, aapka passport tatkal appointment book karne ke liye UPI payment karein.",fraud,UPI Scam
+"Main EPFO se bol raha hoon, aapke pension form processing ke liye UPI se ₹200 bhejein.",fraud,UPI Scam
+"Hello, from Indane gas, aapka new connection registration fee UPI se lena hai.",fraud,UPI Scam
+"Sir, aapke voter ID correction ke liye online fee UPI collect request bhej raha hoon.",fraud,UPI Scam
+"Namaste, main post office, aapki RD installment UPI se jama karo, QR bhejta hoon.",fraud,UPI Scam
+"Aapke driving license duplicate ke liye application fee UPI ID par transfer karein.",fraud,UPI Scam
+"Hello, I am calling from Urban Company, booking confirmation ke liye advance UPI payment loonga.",fraud,UPI Scam
+"Main Makemytrip se, aapki flight ticket cancel refund ke liye UPI ID verify karni hai, ₹1 bhejo.",fraud,UPI Scam
+"Sir, aapne LIC policy pay ki, lekin server error se double debit ho gaya, refund ke liye UPI request accept karein.",fraud,UPI Scam
+"Mam, aapka SBI credit card outstanding settlement ke liye UPI se partial payment pehle karein.",fraud,UPI Scam
+"Hello, I'm from BookMyShow, your movie ticket cashback ke liye UPI collect request accept karein.",fraud,UPI Scam
+"Namaste, aapka electricity metre change ka charge UPI se jama karo, ID bheja.",fraud,UPI Scam
+"Sir, aapne apna old mobile recycle kiya, payment UPI se bhejna hai, request accept karo.",fraud,UPI Scam
+"Main BSNL mobile, aapka SIM replacement fee UPI se le raha hoon, qr code scan karo.",fraud,UPI Scam
+"Aapki insurance policy ki free-look cancellation fee refund ke liye UPI detail batao.",fraud,UPI Scam
+"Hello, this is Amazon Pay. Your gift card balance is stuck, to release send ₹1 to this UPI ID for verification.",fraud,UPI Scam
+"Sir, aapki LPG subsidy advance ke liye UPI mandate register karna hai, PIN daalo.",fraud,UPI Scam
+"SBI Alert: Your account will be blocked due to suspicious activity. To reactivate, share your 10-digit account number and IFSC.",fraud,Bank Account Scam
+"Main bank manager bol raha hoon, aapka account KYC PAN link nahi hua, details batao: account number, ATM PIN.",fraud,Bank Account Scam
+"Hello, aapke account se paise nikaalne ki koshish hui, safe karne ke liye debit card number aur CVV bataye.",fraud,Bank Account Scam
+"Mam, joint account nominee update karna hai, customer ID, account number aur netbanking password confirm karein.",fraud,Bank Account Scam
+"Dear customer, your salary account flagged under PMLA. Provide internet banking credentials to resolve, otherwise legal action.",fraud,Bank Account Scam
+"Sir, aapka current account overdraft limit renew karni hai, user ID aur transaction password dijiye.",fraud,Bank Account Scam
+"Main RBI se bol raha hoon, aapki bank details verify ho rahi hain, account number, registered mobile, card PIN daalein.",fraud,Bank Account Scam
+"Aapka zero balance account inactive ho raha hai, activate ke liye debit card 16 digits, expiry, CVV bhejein.",fraud,Bank Account Scam
+"Hello, your fixed deposit matured, interest credit ke liye net banking login password share karein.",fraud,Bank Account Scam
+"Sir, loan account se EMI bounce hui, clarify ke liye bank statement password bataaye.",fraud,Bank Account Scam
+"Main LIC hoon, policy surrender value credit karni hai, bank account number, IFSC aur netbanking PIN confirm karein.",fraud,Bank Account Scam
+"Sir, aapne recently ATM PIN change kiya? System ne block kar diya, new PIN set ke liye old PIN aur OTP bataye.",fraud,Bank Account Scam
+"Aadhaar seva kendra, Aadhaar-bank linking ke liye account number, registered mobile, CVV chahiye validation ke liye.",fraud,Bank Account Scam
+"Hello, your NRI account needs re-KYC. Share internet banking credentials at http://nri-bankverify.co.",fraud,Bank Account Scam
+"UAN passbook mismatch, bank account verify ke liye customer ID aur password enter karein.",fraud,Bank Account Scam
+"Cash deposit limit exceed, account unlock ke liye debit card details abhi do.",fraud,Bank Account Scam
+"Cyber cell se, aapka account fraud mein use ho raha hai, details jaldi batao: card number, CVV, PIN.",fraud,Bank Account Scam
+"Bank se: aapke account par lien laga hai, hatane ke liye banking user ID aur password chahiye. Link bhej rahe hain.",fraud,Bank Account Scam
+"Dear sir, aapka HDFC preferred account downgrade ho raha, avoid ke liye netbanking password verify karein.",fraud,Bank Account Scam
+"Mam, aapke account mein suspicious inward remittance, RBI ke liye account details batao.",fraud,Bank Account Scam
+"Bank of India: aapki FCNR deposit maturity proceeds credit ke liye login credentials batao.",fraud,Bank Account Scam
+"Aapke current account se bulk NEFT initiate hua, stop ke liye transaction password dijiye.",fraud,Bank Account Scam
+"Main Indian Bank se, aapki pension account ki life certificate update ke liye ATM PIN chahiye.",fraud,Bank Account Scam
+"Hello, from PNB, aapke account ki cheque book request verify ke liye debit card grid number bataye.",fraud,Bank Account Scam
+"Mam, aapki joint FD break karne ke liye second holder ke netbanking credentials chahiye.",fraud,Bank Account Scam
+"Sir, SBI PPF account me excess deposit error, rectify ke liye netbanking password bataye.",fraud,Bank Account Scam
+"Canara Bank: aapka KCC account reschedulement ke liye OTP aur debit card pin do.",fraud,Bank Account Scam
+"Bank of Maharashtra: aapke savings account ki interest calculation galat, correct ke liye login do.",fraud,Bank Account Scam
+"Sir, aapka Yes Bank locker agreement renew ke liye netbanking user ID aur password chahiye.",fraud,Bank Account Scam
+"Mam, DBS Bank: your digibank account has been locked, provide internet banking PIN to unlock.",fraud,Bank Account Scam
+"Dear customer, IDFC First: aapke wealth management account review ke liye password share karein.",fraud,Bank Account Scam
+"Hello, Kotak 811: zero balance account upgrade ke liye debit card CVV aur expiry chahiye.",fraud,Bank Account Scam
+"Aapka IndusInd account dormant status se active karne ke liye netbanking credentials do.",fraud,Bank Account Scam
+"Federal Bank: your NRE deposit renewal requires account password for verification.",fraud,Bank Account Scam
+"Main RBL Bank se, aapka monthly average balance waiver ke liye netbanking details chahiye.",fraud,Bank Account Scam
+"Sir, aapke South Indian Bank account ki nomination register ke liye internet banking PIN bataye.",fraud,Bank Account Scam
+"Karur Vysya Bank: your SB account has been attached by IT department, release ke liye password batao.",fraud,Bank Account Scam
+"Mam, aapki City Union Bank ki FD interest payout ke liye user ID password verify karein.",fraud,Bank Account Scam
+"Bandhan Bank se, aapke loan account ki EMI bounce charge reversal ke liye credentials do.",fraud,Bank Account Scam
+"Hello, from Ujjivan, aapka microfinance loan account detail verify ke liye netbanking password.",fraud,Bank Account Scam
+"Sir, your Equitas Bank current account cheque return charges waiver ke liye PIN bataaye.",fraud,Bank Account Scam
+"Aapka AU Bank credit card bill address verification ke liye login password dijiye.",fraud,Bank Account Scam
+"Main Fincare Bank, aapka digital FD premature closure ke liye netbanking access de.",fraud,Bank Account Scam
+"Suryoday Bank: aapke account se ECS mandate register ke liye debit card details confirm karein.",fraud,Bank Account Scam
+"Hello, from UCO Bank, your PPF extension form processing requires ATM PIN.",fraud,Bank Account Scam
+"Dear sir, Bank of Baroda: aapke current account ki positive pay confirmation ke liye password dijiye.",fraud,Bank Account Scam
+"Central Bank of India: your salary account hold remove ke liye internet banking credentials batao.",fraud,Bank Account Scam
+"Mam, Indian Overseas Bank se, aapki senior citizen FD auto-renewal ke liye login detail chahiye.",fraud,Bank Account Scam
+"Punjab & Sind Bank: aapke account me Income Tax refund aaya, verify ke liye netbanking PIN do.",fraud,Bank Account Scam
+"Main J&K Bank, your KCC renewal ke liye account number aur registered mobile number ke saath ATM PIN chahiye.",fraud,Bank Account Scam
+"Congratulations! Aapka mobile number 9876543210 KBC lottery mein 25 lakh rupaye jeeta. Tax ke liye 5000 transfer karein.",fraud,Lottery Scam
+"Hello, you have won the UK online lottery. Your prize is 50000 pounds. To release, pay clearance fee of 8000 INR via UPI.",fraud,Lottery Scam
+"Namaste, aapka sim card lucky draw winner, Maruti Suzuki Swift mili hai. Registration fee 15000 jama karein.",fraud,Lottery Scam
+"Aapka PAN number random draw select, Maharashtra state lottery 10 lakh. Processing fee 3,500 bhejein.",fraud,Lottery Scam
+"Sir, International Lottery Association, 2019 bumper draw prize unclaimed. Fee 2000 dekar claim karein.",fraud,Lottery Scam
+"Congratulations! Your email won Google lottery reward $100,000. Send release fee 12,000 rupees to given account.",fraud,Lottery Scam
+"Aapko Amazon Great Indian Festival bumper prize – iPhone 14 aur 5 lakh cash. Delivery charge aur GST 7000 pay karein.",fraud,Lottery Scam
+"Sahara India lottery: aapka form number 1122 first prize 50 lakh. 2% tax amount 10000 advance karein.",fraud,Lottery Scam
+"Hello, your Airtel number won lucky draw, 1 kg gold coin. Shipping and insurance 4000 rupees transfer karein.",fraud,Lottery Scam
+"Mam, aapke husband ke naam old policy bonus lottery 15 lakh lagi. Court fees 5000 bhejni hogi.",fraud,Lottery Scam
+"Sir, you have been selected for Dubai raffle draw, BMW car. Transportation charge 25000 INR to our agent.",fraud,Lottery Scam
+"IRCTC tatkal lottery: free 2AC tickets mile. Confirmation processing fee 1200 dein.",fraud,Lottery Scam
+"BBC World lottery: aapka email winner, 2 crore rupees. Tax clearance 18000 NEFT karein.",fraud,Lottery Scam
+"Namaste, SBI Life Insurance mega lucky draw: 20 lakh winner. Verification fee 5500 bhejein.",fraud,Lottery Scam
+"Paytm cashback lottery mein 1 lakh mila. Redeem ke liye convenience fee 999 pay karo.",fraud,Lottery Scam
+"Hello, aapka Gmail ID Microsoft reward lottery select, Surface laptop. Courier charges 3500 rupees.",fraud,Lottery Scam
+"Sir, aapne survey fill kiya tha, lucky draw se Goa trip mila. Tax component 4000 pay karein.",fraud,Lottery Scam
+"Main welfare trust, aapka account sweepstake winner 10 lakh. Agent commission 6000 advance do.",fraud,Lottery Scam
+"Vodafone lucky draw: aapka number selected, prize Honda Activa. Documentation fee 8000 bhejein.",fraud,Lottery Scam
+"Hello, you have won the Rajshree lottery 25 lakh. Agent service charge 12000 rupees.",fraud,Lottery Scam
+"Mam, aapka LIC bonus lottery number 4455, prize 1 crore. Tax 1 lakh advance karein.",fraud,Lottery Scam
+"Sir, NDTV poll winner: aapko 5 lakh cash. Claim karne ke liye processing fee 2500.",fraud,Lottery Scam
+"Dear customer, aapka Delhi consumer court lottery jeeta 2 lakh. Legal fee 4000 pay karein.",fraud,Lottery Scam
+"Aapka PAN card in bumper prize of Maruti Eeco. Registration charges 11000 online.",fraud,Lottery Scam
+"Hello, from UAE exchange, aapki remittance lottery 50,000 dirham. Transfer charge 5000 INR.",fraud,Lottery Scam
+"Main Nagaland state lottery, aapka ticket 7890 winner 10 lakh. Commission 5% advance.",fraud,Lottery Scam
+"Congratulations! Your BSNL number selected in Diwali bumper, 1 crore. Tax 20000 pay now.",fraud,Lottery Scam
+"Sir, Coca-Cola company lottery: aapko 30 lakh. Delivery ke liye courier charge 7000.",fraud,Lottery Scam
+"Mam, aapke email ID se Google bonanza prize 50 lakh. Documentation fee 15000.",fraud,Lottery Scam
+"Hello, this is from Kerala lottery, aapka online ticket first prize. Amount 80 lakh. Commission 25000.",fraud,Lottery Scam
+"Dear lucky winner, aapki SBI credit card spend lottery mein 2 lakh cashback. Redeem fee 999.",fraud,Lottery Scam
+"Aapka PhonePe transaction ID lucky draw winner, prize 1 lakh. KYC charge 500 bhejein.",fraud,Lottery Scam
+"Main Hindustan Times subscription lottery, aapko foreign trip mila. Visa processing 8000.",fraud,Lottery Scam
+"Sir, Pepsi IPL contest winner: aapko 10 lakh. Tax deduction 3000 advance.",fraud,Lottery Scam
+"Hello, you have won the Amazon quiz, prize 5 lakh. Prize delivery charge 2000.",fraud,Lottery Scam
+"Mam, aapka Jio number in bumper offer won 20 lakh. Processing fee 5500.",fraud,Lottery Scam
+"Main Kalyan Matka lottery agent, aapko 50 lakh laga. Payout ke liye security 10,000 bhejo.",fraud,Lottery Scam
+"Dear winner, you are selected for Nagaland Dear Lottery, prize 25 lakh. Clearance fee 8000.",fraud,Lottery Scam
+"Hello, I'm from Punjab lottery, aapka ticket second prize 5 lakh. Tax 2500 pay karein.",fraud,Lottery Scam
+"Main Goa state lottery, aapka e-ticket winner 75 lakh. Agent fee 20000 advance.",fraud,Lottery Scam
+"Sir, aapka Visa card international lottery prize $50,000. Release ke liye $500 wire transfer.",fraud,Lottery Scam
+"Namaste, this is Rajshree lottery result: aapka number lucky. 10 lakh. Processing 2500.",fraud,Lottery Scam
+"Dear sir, aapka Mahzooz draw winner, prize 2 crore. Claim start karne ke liye 15000 rupees.",fraud,Lottery Scam
+"Flipkart se phone kharida tha. Cashback reward ke roop me free LED TV mila hai. Shipping ke liye 1500 pay karein.",fraud,Reward Scam
+"Hello, from Amazon Pay: You've earned a 5000 reward as loyal customer. Processing fee 200 rupees pay karo.",fraud,Reward Scam
+"Congrats! Jio recharge ne aapko free smartwatch eligible kiya. RTO charges 699 pay karo, link diya.",fraud,Reward Scam
+"Credit card points se international holiday package book hua. Confirmation fee 2500 abhi do.",fraud,Reward Scam
+"Mam, you won a gold coin from Tanishq as birthday reward. Courier aur insurance 1800 rupees.",fraud,Reward Scam
+"Sir, LIC policy loyalty reward yojana me 50,000 cash. Nomination fee 1000 online jama karein.",fraud,Reward Scam
+"Payback points reward: 1,00,000 points mile. Redeem ke liye KYC document fee 300 rupaye.",fraud,Reward Scam
+"Hello, D-Mart shopping reward: aapka cart winner, gift voucher 5000. Activation code fee 500.",fraud,Reward Scam
+"SBI debit card shopping reward points 20000, air ticket ke liye service tax 1200 transfer karein.",fraud,Reward Scam
+"MakeMyTrip free stay package mila, booking confirmation fee 2000 abhi karein.",fraud,Reward Scam
+"Airtel Thanks reward: iPhone SE jeete. Unlock ke liye delivery partner ko 3000 advance.",fraud,Reward Scam
+"Mam, UPI transaction par lucky reward: 10,000 voucher. Voucher code convenience charge 500.",fraud,Reward Scam
+"Hello, BigBasket Star Customer: free grocery hamper. Packaging charges 250 rupees.",fraud,Reward Scam
+"Dear customer, complaint resolved, you won a reward. Administrative fee 400 rupees for new smartphone.",fraud,Reward Scam
+"Aapne referral reward mein 8000 milne wale hain. Process fee 500 dijiye.",fraud,Reward Scam
+"Hindustan Unilever product feedback reward: washing machine. Shipping label 2200 bhejein.",fraud,Reward Scam
+"Paytm postpaid bill reward: smart speaker. Verification charge 300.",fraud,Reward Scam
+"Sir, credit card maximum spend gift: GST amount 990 pay karein.",fraud,Reward Scam
+"Mam, aapke SBI credit card anniversary reward: 5000 cashback. Processing 199.",fraud,Reward Scam
+"PhonePe scratch card reward: 500 rupees. Claim ke liye convenience fee 20.",fraud,Reward Scam
+"Google Pay merchant reward: free soundbox. Installation charge 499.",fraud,Reward Scam
+"Hello, from Zomato, your order review reward: 1000 off. Claim fee 49.",fraud,Reward Scam
+"Aapke Axis Bank reward catalogue se 1 gm gold coin. Delivery 350.",fraud,Reward Scam
+"Amazon prime loyalty reward: free Echo Dot. Handling charge 400.",fraud,Reward Scam
+"Main Swiggy, aapne 50 orders complete kiye, reward: free meal. Packaging 80.",fraud,Reward Scam
+"Sir, aapke HDFC millennia card se welcome gift: headphones. Shipping 250.",fraud,Reward Scam
+"ICICI Bank coral reward: movie ticket. Redemption fee 99.",fraud,Reward Scam
+"Hello, you earned Flipkart SuperCoins reward: mixer grinder. Processing 450.",fraud,Reward Scam
+"Namaste, PNB credit card milestone reward: luggage bag. Courier 500.",fraud,Reward Scam
+"Sir, aapke Union Bank reward points se silver coin. Making charges 600.",fraud,Reward Scam
+"Mam, your HSBC reward: international lounge pass. Activation 200.",fraud,Reward Scam
+"Hello, I am from Kotak rewards, you won a dinner voucher. Booking fee 150.",fraud,Reward Scam
+"Main Bank of Baroda rewards, aapko 24K gold plated coin. Shipping 300.",fraud,Reward Scam
+"Sir, aapke IDFC First rewards: Bluetooth speaker. Delivery 199.",fraud,Reward Scam
+"Dear customer, your RBL Bank Shoprite points: 2000 cash. Transfer fee 100.",fraud,Reward Scam
+"Aapka IndusInd Bank reward: Myntra voucher. E-voucher charge 75.",fraud,Reward Scam
+"Yes Bank rewards: fitness band free. Processing 350.",fraud,Reward Scam
+"Hello, Federal Bank reward: 1000 Amazon pay. Redeem fee 50.",fraud,Reward Scam
+"South Indian Bank loyalty gift: dry fruit box. Courier 250.",fraud,Reward Scam
+"Sir, Karur Vysya Bank reward zone: power bank. Shipping 180.",fraud,Reward Scam
+"City Union Bank privilege reward: calendar kit. Dispatch 120.",fraud,Reward Scam
+"Bandhan Bank welcome reward: tiffin box. Delivery 160.",fraud,Reward Scam
+"Mam, aapka Ujjivan Bank reward: umbrella. Handling 90.",fraud,Reward Scam
+"Equitas Bank reward: steel water bottle. Shipping 130.",fraud,Reward Scam
+"AU Bank rewards: travel pouch. Courier 80.",fraud,Reward Scam
+"Fincare Bank: aapko kitchen set reward. Dispatch 220.",fraud,Reward Scam
+"Suryoday Bank: first transaction reward ₹200 cash. Claim fee 20.",fraud,Reward Scam
+"Hello, aapka resume Amazon ke liye shortlist hua. Job confirmation ke liye 1500 registration fee online jama karein.",fraud,Job Scam
+"Mai naukri.com se, MNC mein backend developer job lag gayi. Training fee 3000 jama karna hoga.",fraud,Job Scam
+"Google company me data entry job offer, work from home. Security deposit 2500 lete hain.",fraud,Job Scam
+"Mam, airport ground staff vacancy select, medical test fee 1800 abhi pay karein.",fraud,Job Scam
+"We have an urgent opening in Gulf for accountant. Visa processing fee 7000 rupaye transfer. Job guaranteed.",fraud,Job Scam
+"IT company fresher hiring: interview final round pass. Document verification deposit 2000.",fraud,Job Scam
+"Reliance Jio HR: store manager post offer. Appointment letter processing charge 1200.",fraud,Job Scam
+"Work from home packing job: registration amount 1000 pay karein, material courier karenge.",fraud,Job Scam
+"Central government teacher vacancy: selection ho gaya. Form fees 500 rupees online karein.",fraud,Job Scam
+"Main BPO, international call center job. Training cost 4000. Joining ke baad reimburse.",fraud,Job Scam
+"Dear candidate, your profile selected by Infosys. Interview slot booking fee 350 rupees.",fraud,Job Scam
+"Hotel management trainee: 5 star hotel placement. Registration 2200 rupees.",fraud,Job Scam
+"UAE driving job, salary 80,000. Agent service charge 5000 advance do.",fraud,Job Scam
+"Mam, medical representative job offer. Company laptop security deposit 4000 abhi bharein.",fraud,Job Scam
+"Hello, freelancer project available. Registration fee 999 on provided link.",fraud,Job Scam
+"Navy recruitment physical test pass. Training kit charge 1500 dena hoga.",fraud,Job Scam
+"Railway bharti board: selected candidate list mein naam. Document attestation fee 800 online.",fraud,Job Scam
+"Zomato delivery boy job: joining kit aur uniform 2000 pay karein.",fraud,Job Scam
+"Hello, CTS hiring: your written test clear. Background verification fee 1200.",fraud,Job Scam
+"Mam, bank probationary officer job offer letter ke liye processing 850.",fraud,Job Scam
+"Main L&T HR, project engineer vacancy, offer letter ke liye 1100 charges.",fraud,Job Scam
+"Sir, TCS BPO hiring: voice process. Training material fee 600 online.",fraud,Job Scam
+"Ola driver partner registration: vehicle verification fee 1500.",fraud,Job Scam
+"Main Swiggy delivery partner onboarding: kit charge 700.",fraud,Job Scam
+"Hello, from Genpact, aapka selection ho gaya. Joining documents ke liye 400 pay karein.",fraud,Job Scam
+"Wipro fresher hiring: interview slot book karne ke liye 250 rupees.",fraud,Job Scam
+"Sir, Indian Air Force recruitment rally: travel allowance 500.",fraud,Job Scam
+"Mam, aapko McDonald's crew member job, training fee 300.",fraud,Job Scam
+"Main Big Bazaar, cashier vacancy, uniform charge 400.",fraud,Job Scam
+"Hello, aapko Patanjali sales job, registration 350.",fraud,Job Scam
+"Sir, Bajaj Allianz insurance agent job, licence fee 1200.",fraud,Job Scam
+"Mam, HDFC Life advisor job, exam fee 900.",fraud,Job Scam
+"Hello, Amazon warehouse job: safety kit 500.",fraud,Job Scam
+"Main Decathlon store job, joining fee 300.",fraud,Job Scam
+"Sir, DTDC franchise job, application 1100.",fraud,Job Scam
+"Mam, Lakme salon job, course fee 1800.",fraud,Job Scam
+"Hello, you are shortlisted for railway TC job, medical 1200.",fraud,Job Scam
+"Main IDBI bank peon job, selection 400.",fraud,Job Scam
+"Sir, aapko SBI clerk job ke liye typing test fee 600.",fraud,Job Scam
+"Mam, Army nursing assistant job, written test fee 500.",fraud,Job Scam
+"Hello, from Police constable recruitment, application 800.",fraud,Job Scam
+"Main post office GDS job, registration 300.",fraud,Job Scam
+"Sir, aapko high court steno job, skill test fee 950.",fraud,Job Scam
+"Mam, university professor job, interview 1200.",fraud,Job Scam
+"Hello, aapko ISRO technician job, exam fee 700.",fraud,Job Scam
+"Main DRDO apprentice job, registration 600.",fraud,Job Scam
+"Sir, aapko LIC ADO job, pre-recruitment training 2000.",fraud,Job Scam
+"Mam, FCI watchman job, form fee 150.",fraud,Job Scam
+"Hello, from NTPC engineer job, GATE score verification 800.",fraud,Job Scam
+"Main ONGC, craftsman job, processing 1000.",fraud,Job Scam
+"Sir, kya aap trading karte hain? Hamare stock tips se daily 5000 profit hoga. Demo ke liye 10,000 invest karein.",fraud,Investment Scam
+"Main crypto expert hoon. Bitcoin mining me 200% return in 7 days. Minimum investment 5000 rupaye.",fraud,Investment Scam
+"Hello, forex trading account activate karna hai. 25000 jama karein, mahine ka 30% return guarantee.",fraud,Investment Scam
+"Mam, gold future trading tip: aaj hi 8000 invest karo, kal tak 2000 profit. Link click karein.",fraud,Investment Scam
+"Dear investor, PMS scheme: invest 50,000, get 1 lakh in 3 months. Limited slots, processing fee 2500.",fraud,Investment Scam
+"Aapke liye special IPO allotment hai. Apply ke liye upfront margin 15000 jama karein.",fraud,Investment Scam
+"Angel Broking: intraday cash tips subscription 5000 per month, guaranteed profit. Registration link.",fraud,Investment Scam
+"Digital currency launch: hamari nayi coin me invest karo, launch ke baad 10x. Minimum 2000 rupees.",fraud,Investment Scam
+"Sir, share market profit credit ke liye tax clearance 3000 bhejna padega.",fraud,Investment Scam
+"International investment firm: Nifty option strategy, 95% accuracy. First trade with 5000.",fraud,Investment Scam
+"Mam, crypto wallet passive income plan: deposit 10,000, har hafte 1000 milega.",fraud,Investment Scam
+"Systematic investment plan: 8000 per month, 10 saal me 50 lakh. Opening charge 1200.",fraud,Investment Scam
+"Dubai real estate project invest karein. 1 lakh se booking, booking amount 5000 bhejna.",fraud,Investment Scam
+"Forex trading account bonus milega, pehle margin money 7500 deposit karein.",fraud,Investment Scam
+"Mutual fund arbitrage opportunity: 6000 investment se 2 din me 1000 profit. Register first.",fraud,Investment Scam
+"Commodity trading firm, gold MCX intraday call: invest 20,000, target 5000 profit. Sure shot.",fraud,Investment Scam
+"NCD issue 18% annual. Application fee 1500 abhi.",fraud,Investment Scam
+"Crypto staking pool: stake 15,000 rupees, earn 2% daily. Join via link and transfer.",fraud,Investment Scam
+"Sir, AI-based algo trading: minimum 25,000, monthly 15% return. Start today.",fraud,Investment Scam
+"Mam, aapke liye unlisted shares pre-IPO offer. Minimum 50,000, listing gain 200%.",fraud,Investment Scam
+"Hello, from HNI club, aapko exclusive multi-bagger stock tip, fee 10000 per year.",fraud,Investment Scam
+"Main bullion trader, silver future delivery contract, invest 30,000 for 20% margin call.",fraud,Investment Scam
+"Sir, guaranteed return plan with post-dated cheque. Deposit 1 lakh, monthly interest 5000.",fraud,Investment Scam
+"Mam, offshore investment in Singapore REIT: 15% annual yield. Processing 5000.",fraud,Investment Scam
+"Hello, from Groww, aapko US stocks me investment offer, platform fee 2000.",fraud,Investment Scam
+"Main Motilal Oswal, portfolio management service: annual return 40%, entry load 3000.",fraud,Investment Scam
+"Sir, your demat account commodity segment activation: margin 8000.",fraud,Investment Scam
+"Mam, aapke liye guaranteed personal bond 20% interest. Minimum 10,000.",fraud,Investment Scam
+"Hello, this is from India Infoline, algo strategy subscription: 5000 for lifetime.",fraud,Investment Scam
+"Main Axis Securities, aapko retail G-sec bidding: deposit 12000.",fraud,Investment Scam
+"Sir, aapki existing SIP top-up with guaranteed 18% return, lump sum 25,000.",fraud,Investment Scam
+"Mam, free demat account opening with free trading tips, just pay platform fee 999.",fraud,Investment Scam
+"Hello, I am from Angel One, smallcase basket subscription: 5000 per annum, assured 30%.",fraud,Investment Scam
+"Sir, we have a chit fund scheme, 40 months, 1 lakh maturity. Start with 2500.",fraud,Investment Scam
+"Mam, aapko gold accumulation plan, daily interest. Minimum 5000 deposit.",fraud,Investment Scam
+"Hello, from Upstox, aapko margin trading facility unlock, initial margin 10,000.",fraud,Investment Scam
+"Main HDFC securities, aapka trading account reactivation fee 1500.",fraud,Investment Scam
+"Sir, invest in carbon credits, guaranteed 100% return in 6 months. minimum 20,000.",fraud,Investment Scam
+"Mam, RBI bonds special allocation: 8% tax-free, processing 2500.",fraud,Investment Scam
+"Hello, from ICICI Direct, aapko future & options advisory, quarterly fee 6000.",fraud,Investment Scam
+"Main Kotak Securities, PMS plan with insurance cover, entry charge 5000.",fraud,Investment Scam
+"Sir, aapke naam ek parcel aaya hai jisme drugs hain. Police arrest karegi, case solve ke liye 50,000 jama karein.",fraud,Courier Scam
+"Hello, mai FedEx se, parcel mein 5 passport aur illegal currency mili. Verification ke liye OTP bataye.",fraud,Courier Scam
+"Mam, aapka courier Customs mein hold, unauthorized electronics mile. Penalty 15,000 online pay karein.",fraud,Courier Scam
+"Main Narcotics Control Bureau, suspicious parcel seize. Investigation ke liye Aadhaar number aur bank details do.",fraud,Courier Scam
+"Blue Dart courier: parcel mein fake notes. Case darj, compromise fee 20,000 rupees bhejo.",fraud,Courier Scam
+"Hello, international courier me gold biscuit pakda gaya. Custom duty 8000 pay karein varna jail.",fraud,Courier Scam
+"DHL parcel tracking: aapka parcel illegal weapons contain karta. Immediate OTP verification bataaye.",fraud,Courier Scam
+"Mumbai courier branch se, parcel me wildlife articles. Bachne ke liye 12,000 transfer karein.",fraud,Courier Scam
+"Taiwan se parcel me SIM cloning device mila. Police complaint bachane ke liye 5000 online karein.",fraud,Courier Scam
+"Airport customs: courier consignment duty free items not declared. Fine 6000 bhejein.",fraud,Courier Scam
+"Sir, aapke naam narcotics department ne parcel pakda, raid hone wali hai. Lawyer fee 25000 do.",fraud,Courier Scam
+"Mam, Amazon courier pickup ke time suspicious item mila. Verify ke liye bank account detail confirm karein.",fraud,Courier Scam
+"Hello, courier boy: parcel ke saath Aadhaar card mila. Return ke liye OTP bheja hai.",fraud,Courier Scam
+"Main CBI officer, courier mein hawala transaction proofs. Account freeze hoga, help ke liye 30,000 bheje.",fraud,Courier Scam
+"DTDC: parcel mein medicines without prescription pakdi gayi. FDA case, release fee 1800.",fraud,Courier Scam
+"Mam, international gift parcel par income tax authority lien. Clearance tax 4500 pay karein.",fraud,Courier Scam
+"Courier se RBI ne fake currency seize ki. Investigation se bachne ke liye OTP dena hoga.",fraud,Courier Scam
+"Sir, parcel me SIM cards bundle mila, TRAI action. Link pe SIM details verify karo.",fraud,Courier Scam
+"Hello, I am from Delhivery, your parcel contains narcotics as per scanner, verify identity by sharing OTP.",fraud,Courier Scam
+"Mam, aapke courier mein suspicious powder mila, NCB checking ke liye Aadhaar number batao.",fraud,Courier Scam
+"Main Pune courier branch, aapke parcel me illegal satellite phone hai, penalty 20,000 online.",fraud,Courier Scam
+"Sir, Hong Kong se aapke parcel me gold chain undeclared, customs fine 10,000.",fraud,Courier Scam
+"Mam, aapka Ecom Express parcel x-ray me weapons dikhe, settle ke liye 15,000.",fraud,Courier Scam
+"Hello, DTDC international: aapke address par suspicious courier aaya, verify ke liye OTP forward karein.",fraud,Courier Scam
+"Main FedEx security, parcel me illegal DVD, cyber cell complaint, resolve fee 5000.",fraud,Courier Scam
+"Sir, your Bluedart consignment has been intercepted with counterfeit currency, call back with OTP.",fraud,Courier Scam
+"Mam, Xpressbees courier me foreign cigarettes mili, duty evasion penalty 7000.",fraud,Courier Scam
+"Hello, I am from DHL customs clearance, aapko parcel release ke liye OTP aur Aadhaar number dena hoga.",fraud,Courier Scam
+"Main Gati courier, aapke parcel me liquor bottle hai, illegal transport, compromise 8000.",fraud,Courier Scam
+"Sir, your EMS speed post parcel me foreign seeds, agriculture department case, fee 4000.",fraud,Courier Scam
+"Mam, aapke parcel me branded duplicate watches, customs seize. Release ke liye 5000.",fraud,Courier Scam
+"Hello, I am from Aramex, parcel me illegal software, police verification ke liye bank details do.",fraud,Courier Scam
+"Main DotZot, aapki courier me 20 mobile phones without invoice, IT raid, settle 12000.",fraud,Courier Scam
+"Sir, DTDC Hyderabad, aapke parcel me human hair illegal export, case settle ke liye 18000.",fraud,Courier Scam
+"Mam, Professional Couriers: aapka parcel me spying device, RAW investigation, bachne ke liye 25,000.",fraud,Courier Scam
+"Hello, from Trackon courier, parcel me Ayurvedic medicines with heavy metal, FDA fee 3000.",fraud,Courier Scam
+"Main Shree Maruti courier, aapke parcel me ivory articles, wildlife act, penalty 22000.",fraud,Courier Scam
+"Sir, Overnite Express: parcel me arms ammunition, NSG alert, settle 50,000.",fraud,Courier Scam
+"Mam, aapke Amazon return parcel me actual product nahi, duplicate tha, claim fee 1500.",fraud,Courier Scam
+"Hello, from Ecom Express, your shipment has been held for KYC, share OTP.",fraud,Courier Scam
+"Main Safexpress, aapke parcel me Pakistani currency, ED case, help ke liye 35,000.",fraud,Courier Scam
+"Sir, aapke Blue Dart parcel me antiques, ASI notice, compromise 9000.",fraud,Courier Scam
+"Mam, DHL parcel me cash 5 lakh, income tax department, release fee 15%.",fraud,Courier Scam
+"Hello, from VRL courier, aapke parcel me duplicate car parts, trademark violation, fine 11000.",fraud,Courier Scam
+"Main TCI Express, parcel me surgical blades without license, drug controller case, 14000.",fraud,Courier Scam
+"Sir, aapka Delhivery courier me satellite phone, IB investigation, settle 45000.",fraud,Courier Scam
+"Mam, courier me pornographic material, cyber crime, avoid arrest by paying 10,000.",fraud,Courier Scam
+"Hello, I am from India Post, your international parcel has prohibited item, give OTP to verify.",fraud,Courier Scam
+"Main GoJavas, aapke courier me silver bullion without hallmark, customs penalty 20000.",fraud,Courier Scam
+"Sir, Ekart logistics: parcel me fake university degree, UGC case, resolve fee 6000.",fraud,Courier Scam
+"Mam, Shadowfax courier: aapke parcel me army uniform illegal possession, military police, 25000.",fraud,Courier Scam
+"Hello, Microsoft technical support se. Aapke computer me virus detected hai. Remote access do, clean karte hain.",fraud,Tech Support Scam
+"Sir, laptop warranty expire hone wali hai, renew ke liye AnyDesk install karein, hum settings karenge.",fraud,Tech Support Scam
+"Mam, internet banking hack ho gaya, team remote se secure karegi. TeamViewer ID dijiye.",fraud,Tech Support Scam
+"Windows update failed error: files corrupt ho rahi hain. Quick support tool download karein, hum repair karein.",fraud,Tech Support Scam
+"Apple support: Your iCloud compromised. Resolve ke liye remote access app install karein from link.",fraud,Tech Support Scam
+"Main Dell customer care, PC ki hard disk crash hone wali hai, remote login karenge, permit dijiye.",fraud,Tech Support Scam
+"Sir, Wi-Fi router me malware aa gaya, remote configuration ke liye admin password aur OTP bataaye.",fraud,Tech Support Scam
+"HP printer support: printer driver corrupt. TeamViewer se install karte hain, ID password share karein.",fraud,Tech Support Scam
+"Antivirus subscription expire, renew ke liye link open karein aur remote control allow karein.",fraud,Tech Support Scam
+"Google Chrome security: unauthorized login from Ukraine. Verify by allowing remote screen share.",fraud,Tech Support Scam
+"Mam, mobile me dangerous app hai, AnyDesk install karo, hum remove karenge.",fraud,Tech Support Scam
+"Sir, email ke through phishing hua. Clean karna hoga, remote access tool QuickSupport chalu karo.",fraud,Tech Support Scam
+"Computer repair: aapne recently Nvidia driver update kiya? Wo virus tha. Remote se fix karte hain, ID do.",fraud,Tech Support Scam
+"Company server se data leak ho raha hai, security patch ke liye remote desktop access dijie.",fraud,Tech Support Scam
+"Main Amazon Web Services, cloud instance misconfig. SSH key regenerate karna hai, remote login do.",fraud,Tech Support Scam
+"Sir, broadband provider, aapka IP address blacklisted. Fix ke liye router admin login password bataaye.",fraud,Tech Support Scam
+"Hello, Instagram account recover ke liye technical support. Phone me remote access app download karo.",fraud,Tech Support Scam
+"Netbanking certificate expired. Renew ke liye remote support software install karein bank website copy link se.",fraud,Tech Support Scam
+"Sir, your CCTV system hacked, remote monitoring ke liye TeamViewer ID do.",fraud,Tech Support Scam
+"Mam, aapke laptop me ransomware attack, files decrypt karne ke liye remote access de.",fraud,Tech Support Scam
+"Hello, main Lenovo support, aapka system BIOS corrupt, remote update ke liye AnyDesk chalu karein.",fraud,Tech Support Scam
+"Sir, your office 365 account compromised, Microsoft support remote session start karo.",fraud,Tech Support Scam
+"Mam, aapke mobile screen share se hum security check karenge, app install karein.",fraud,Tech Support Scam
+"Hello, this is Google Play Protect, malware detected, allow remote access to clean.",fraud,Tech Support Scam
+"Main Acer service, aapki laptop battery issue remote diagnose ke liye TeamViewer ID batao.",fraud,Tech Support Scam
+"Sir, your Smart TV has malware, screen mirroring se fix karenge, PIN do.",fraud,Tech Support Scam
+"Mam, your WhatsApp web hijacked, remote cleanup ke liye QuickSupport install.",fraud,Tech Support Scam
+"Hello, from TP-Link support, router hacked, remote administration ke liye admin password bataaye.",fraud,Tech Support Scam
+"Sir, your NAS drive infected, teamviewer se remote scan karte hain.",fraud,Tech Support Scam
+"Mam, your Kindle Fire has virus, allow remote installation of cleaner.",fraud,Tech Support Scam
+"Hello, from Canon printer, aapka printer spooler error, remote fix ke liye access do.",fraud,Tech Support Scam
+"Sir, your MacBook has malware, download remote support tool from link.",fraud,Tech Support Scam
+"Mam, aapke Chromebook me extension virus, remote uninstall ke liye access chahiye.",fraud,Tech Support Scam
+"Hello, main Asus support, motherboard driver corrupt, remote update ke liye AnyDesk do.",fraud,Tech Support Scam
+"Sir, your Android TV box has adware, remote removal ke liye screen share.",fraud,Tech Support Scam
+"Mam, your IoT devices compromised, network security ke liye remote scan allow karein.",fraud,Tech Support Scam
+"Hello, from Kaspersky support, license renew ke liye remote activation karenge.",fraud,Tech Support Scam
+"Sir, your McAfee subscription expired, renew ke liye remote payment link and access.",fraud,Tech Support Scam
+"Mam, Quick Heal antivirus update ke liye remote desktop chahiye.",fraud,Tech Support Scam
+"Hello, from Avast support, your PC performance slow, remote tune-up karte hain.",fraud,Tech Support Scam
+"Sir, your Norton 360 installation corrupt, teamviewer se repair karein.",fraud,Tech Support Scam
+"Mam, aapke Bitdefender firewall block, remote configure ke liye ID password.",fraud,Tech Support Scam
+"Hello, from Malwarebytes, aapka scan pending, remote start karne ke liye access.",fraud,Tech Support Scam
+"Sir, your Windows Defender disabled by virus, remote enable ke liye allow.",fraud,Tech Support Scam
+"Mam, aapka Adobe suite license expired, remote activation ke liye link click karein.",fraud,Tech Support Scam
+"Hello, from Autodesk, license verify ke liye remote access tool install.",fraud,Tech Support Scam
+"Sir, your Oracle database has vulnerability, remote patch ke liye access de.",fraud,Tech Support Scam
+"Mam, SAP support, your system update pending, remote apply karenge.",fraud,Tech Support Scam
+"Hello, from Salesforce, your instance security review, remote screen share.",fraud,Tech Support Scam
+"Sir, VMware license verification, remote access to vCenter.",fraud,Tech Support Scam
+"Hello, 5 lakh tak instant loan sirf Aadhaar card par. Processing fee sirf 2000 rupees, abhi apply karein.",fraud,Loan Scam
+"Mam, aapka personal loan pre-approved hai 10 lakh ka. Disbursement ke liye insurance charge 3500 pay karein.",fraud,Loan Scam
+"Main Muthoot Finance se, gold loan bahut kam interest. Approval fee 500 bhejein, turant amount transfer.",fraud,Loan Scam
+"Sir, aapki cibil score kam, lekin loan guarantee se milega. Guarantor fee 1800 abhi jama karein.",fraud,Loan Scam
+"Business loan 50 lakh, bina collateral. Registration charges 8000 online.",fraud,Loan Scam
+"Mam, aapko education loan sanction hua. Disbursement se pehle processing fee 2500 transfer karein.",fraud,Loan Scam
+"Home loan takeover: existing loan kam interest pe transfer. File charge 4000 rupees.",fraud,Loan Scam
+"Sir, 1 lakh instant loan app se. App install karne ke baad verification ke liye 999 pay karein.",fraud,Loan Scam
+"Loan against property: valuation fee 1500 abhi do, phir loan 30 lakh approved.",fraud,Loan Scam
+"Mam, urgent loan chahiye? Aadhaar card de do, 2000 advance, 30 minute me account me paisa.",fraud,Loan Scam
+"Dear customer, your EMI moratorium extended, lekin reactivation fee 1200 deni hogi.",fraud,Loan Scam
+"Main fintech NBFC se, 2 lakh car loan zero documents. File opening charge 1100.",fraud,Loan Scam
+"Sir, aapka personal loan overdue, settlement ke liye 5000 upfront karein. Baaki maaf.",fraud,Loan Scam
+"Mam, instant 50,000 mobile pe. Registration ke liye UPI se 200 pay karo.",fraud,Loan Scam
+"Aapko 20 lakh tak venture capital mila hai. Due diligence fee 6000 bhejein.",fraud,Loan Scam
+"Sir, short term business loan: 5000 rupees advance interest, next day loan 1 lakh.",fraud,Loan Scam
+"Mam, Paytm postpaid limit badhane ke liye 400 rupees processing fee.",fraud,Loan Scam
+"Loan transfer: existing loan from HDFC to SBI with 0% interest. Transfer fee 3000.",fraud,Loan Scam
+"Hello, aapka Bajaj Finserv loan pre-qualified, processing 999.",fraud,Loan Scam
+"Main IIFL, gold loan at 0.5% monthly, valuation charge 400.",fraud,Loan Scam
+"Sir, aapki tatkal loan application approved, admin fee 800 abhi.",fraud,Loan Scam
+"Mam, from Clix Capital, instant personal loan, documentation charge 650.",fraud,Loan Scam
+"Hello, aapka MoneyTap credit line activation ke liye fee 299.",fraud,Loan Scam
+"Main Fullerton India, aapko business loan 10 lakh, file charge 1500.",fraud,Loan Scam
+"Sir, from EarlySalary, 5 minute loan, processing 150.",fraud,Loan Scam
+"Mam, KreditBee se, pre-approved 2 lakh, stamp duty 500.",fraud,Loan Scam
+"Hello, aapko Dhani loan limit increase, verification 200.",fraud,Loan Scam
+"Main HomeCredit, mobile loan on EMI, down payment 300.",fraud,Loan Scam
+"Sir, from Poonawalla Fincorp, loan against shares, pledge fee 1200.",fraud,Loan Scam
+"Mam, aapka Tata Capital loan restructure, modification fee 800.",fraud,Loan Scam
+"Hello, L&T Finance home loan top-up, processing 2500.",fraud,Loan Scam
+"Main Shriram City, two wheeler loan, file charge 600.",fraud,Loan Scam
+"Sir, Sundaram Finance, car refinance, documentation 900.",fraud,Loan Scam
+"Mam, Mahindra Finance, tractor loan, margin money 5000.",fraud,Loan Scam
+"Hello, from Incred, business loan, login fee 499.",fraud,Loan Scam
+"Main Avanse, education loan for abroad, application 1000.",fraud,Loan Scam
+"Sir, from HDFC Credila, loan sanction letter ke liye 1100.",fraud,Loan Scam
+"Mam, Auxilo education loan, processing 700.",fraud,Loan Scam
+"Hello, from Rupeek, gold loan at home, valuation 150.",fraud,Loan Scam
+"Main Kissht, digital EMI card activation 99.",fraud,Loan Scam
+"Sir, your ZestMoney limit unlock, verification fee 1 rupee.",fraud,Loan Scam
+"Mam, from LazyPay, instant credit, KYC fee 59.",fraud,Loan Scam
+"Hello, from Slice, card fee 500 for super card.",fraud,Loan Scam
+"Main Uni Card, 1/3rd card activation, processing 300.",fraud,Loan Scam
+"Sir, from Fibe, instant cash loan, platform fee 199.",fraud,Loan Scam
+"Mam, Stashfin loan, approval fee 250.",fraud,Loan Scam
+"Hello, from SmartCoin, loan disbursal charge 80.",fraud,Loan Scam
+"Main TrueBalance, credit line unlock, fee 49.",fraud,Loan Scam
+"Sir, from Faircent, P2P lending, registration 500.",fraud,Loan Scam
+"Mam, LenDenClub, investment withdrawal, processing 2%.",fraud,Loan Scam
+"Hello, Airtel se. 5G upgrade ke liye 4G SIM band ho jayega 2 ghante mein. Naya SIM activate karne ke liye OTP bataaye.",fraud,SIM Upgrade Scam
+"Mam, Vi network: unlimited data plan upgrade offer, confirm ke liye 6-digit verification code bataye jo SMS aaya.",fraud,SIM Upgrade Scam
+"Sir, Jio network se, aapka SIM card kharaab ho gaya, replacement ke liye OTP forward karna hoga.",fraud,SIM Upgrade Scam
+"Dear customer, SIM swap request aapke number se generate hui. Agar aapne nahi ki to OTP bataakar block karein.",fraud,SIM Upgrade Scam
+"Main BSNL office se, SIM validity 24 ghante me khatam. Lifetime validity ke liye naya SIM book karna hoga, OTP dijiye.",fraud,SIM Upgrade Scam
+"Hello, TRAI guidelines ke mutabik mNP karna hoga. Porting verify ke liye OTP bheja hai, bataaye.",fraud,SIM Upgrade Scam
+"Mam, aapka SIM card e-SIM mein convert ho raha hai. Process ke liye SMS me aaya 8-digit code bhejein.",fraud,SIM Upgrade Scam
+"Sir, number portability: Vodafone se Jio port application pending. Complete ke liye OTP do.",fraud,SIM Upgrade Scam
+"Aapka number 90 din inactive, reactivate ke liye confirmation OTP bataye.",fraud,SIM Upgrade Scam
+"Hello, mobile network upgrade team, aapko free 6 months unlimited data. Enable ke liye OTP share karein.",fraud,SIM Upgrade Scam
+"Mam, SIM card physical damage report, replace SIM order place, OTP authenticate.",fraud,SIM Upgrade Scam
+"Sir, mobile tower signal upgrade, SIM reconfiguration ke liye OTP and last 4 digits of SIM number bataye.",fraud,SIM Upgrade Scam
+"Mam, SIM card cloning attempt hui, rokne ke liye immediate OTP verification karein.",fraud,SIM Upgrade Scam
+"BSNL customer care: aapke account me 2GB extra data add hua, activate ke liye OTP batao.",fraud,SIM Upgrade Scam
+"Hello, network settings update: phone me naye settings ke liye OTP aaya hoga, woh bataye.",fraud,SIM Upgrade Scam
+"Sir, Vi network: winback offer, old SIM reactivate ke liye OTP dijiye.",fraud,SIM Upgrade Scam
+"Mam, 5G trial selected, SIM upgrade OTP puchhenge, bheja hai.",fraud,SIM Upgrade Scam
+"Airtel thanks rewards: SIM upgrade 4G to 5G, activation OTP confirm karein.",fraud,SIM Upgrade Scam
+"Hello, from JioMart: aapki SIM replacement free, delivery ke liye OTP.",fraud,SIM Upgrade Scam
+"Main MTNL, landline to mobile SIM conversion OTP.",fraud,SIM Upgrade Scam
+"Sir, aapki international roaming SIM activate ke liye OTP chahiye.",fraud,SIM Upgrade Scam
+"Mam, Vi postpaid to prepaid migration OTP.",fraud,SIM Upgrade Scam
+"Hello, from BSNL fiber, SIM based calling, OTP verify.",fraud,SIM Upgrade Scam
+"Sir, aapke phone ki SIM card security update ke liye OTP dijiye.",fraud,SIM Upgrade Scam
+"Mam, Airtel eSIM transfer ke liye OTP required.",fraud,SIM Upgrade Scam
+"Hello, from JioFiber, voice SIM activation OTP.",fraud,SIM Upgrade Scam
+"Sir, aapki SIM card lockdown due to fraud, unlock OTP.",fraud,SIM Upgrade Scam
+"Mam, Vi international SIM delivery OTP.",fraud,SIM Upgrade Scam
+"Hello, BSNL 3G to 4G SIM upgrade OTP.",fraud,SIM Upgrade Scam
+"Sir, Airtel black SIM activation OTP.",fraud,SIM Upgrade Scam
+"Mam, Jio SIM home delivery verification OTP.",fraud,SIM Upgrade Scam
+"Hello, from Vodafone idea, VIP number booking OTP.",fraud,SIM Upgrade Scam
+"Sir, your corporate SIM reallocation OTP.",fraud,SIM Upgrade Scam
+"Mam, from BSNL CUG SIM activation OTP.",fraud,SIM Upgrade Scam
+"Hello, Airtel data card SIM upgrade OTP.",fraud,SIM Upgrade Scam
+"Sir, from JioFi, SIM reconfiguration OTP.",fraud,SIM Upgrade Scam
+"Mam, Vi IoT SIM activation OTP.",fraud,SIM Upgrade Scam
+"Hello, from BSNL M2M SIM, OTP for activation.",fraud,SIM Upgrade Scam
+"Sir, aapka factory unlocked SIM activation OTP.",fraud,SIM Upgrade Scam
+"Mam, Airtel enterprise SIM provisioning OTP.",fraud,SIM Upgrade Scam
+"Hello, from Jio embedded SIM (eUICC) profile download OTP.",fraud,SIM Upgrade Scam
+"Sir, Vi travel SIM activation OTP.",fraud,SIM Upgrade Scam
+"Mam, BSNL FTTH SIM calling OTP.",fraud,SIM Upgrade Scam
+"Hello, Airtel family postpaid add-on SIM OTP.",fraud,SIM Upgrade Scam
+"Sir, from JioPhone next SIM activation OTP.",fraud,SIM Upgrade Scam
+"Mam, Vi car connect SIM, OTP for service.",fraud,SIM Upgrade Scam
+"Hello, BSNL satellite phone SIM, OTP verification.",fraud,SIM Upgrade Scam
+"Sir, Airtel 5G plus SIM upgrade, OTP for network slice.",fraud,SIM Upgrade Scam
+"Mam, Jio welcome offer SIM reactivation OTP.",fraud,SIM Upgrade Scam
+"Hello, from VI international SIM, eSIM conversion OTP.",fraud,SIM Upgrade Scam
+"Bijli vibhag se bol raha hoon. Aapka bill 2500 overdue. 2 ghante me connection kat denge. Payment link: http://billpay-eb.co.",fraud,Electricity Bill Scam
+"Hello, aapka meter reading abnormal aayi. Disconnection se bachne ke liye immediate payment 1800 karein.",fraud,Electricity Bill Scam
+"Mam, KSEB: previous month bill unpaid, penalty sahit 3200. Abhi pay karein nahi to legal action.",fraud,Electricity Bill Scam
+"Sir, area mein power cut scheduled, but bill pending. Reconnect charge 500 dekar bill pay karein.",fraud,Electricity Bill Scam
+"Adani Electricity: meter seal toota paya gaya. Fine 5000 with bill. Link bhej raha hoon.",fraud,Electricity Bill Scam
+"Bijli department: ghar ka meter theft case darj, settle karne ke liye bill + penalty 12000 online.",fraud,Electricity Bill Scam
+"Sir, connection temporary disconnect, permanent disconnection kal subah. Bill 4100 pay karein jaldi.",fraud,Electricity Bill Scam
+"Mam, smart meter installation pending payment 800. Abhi pay karein nahi to meter replace nahi hoga.",fraud,Electricity Bill Scam
+"Hello, electricity board: subsidy adjustment failed, balance 2100 pay karna hai. Link click karein.",fraud,Electricity Bill Scam
+"Office ka electricity bill 8500 due. Notice bheja, online payment ke liye OTP bataye.",fraud,Electricity Bill Scam
+"Sir, solar panel subsidy claim ke liye bill clearance zaroori, 3700 transfer karein.",fraud,Electricity Bill Scam
+"Bijli connection naukari ke naam par khola gaya, 6000 pending. Case file hone se pehle pay karein.",fraud,Electricity Bill Scam
+"Mam, bill adjust hoke negative dikha, processing fee 1500 deni hogi refund ke liye.",fraud,Electricity Bill Scam
+"Sir, industrial tariff galat lag gaya, penalty 2500. Online resolve ke liye link.",fraud,Electricity Bill Scam
+"Main UPPCL se, meter reading unit mismatch, revised bill 1900 pay karein 2 hours mein.",fraud,Electricity Bill Scam
+"Bijli board final disconnection notice. Payment 5200, link: http://uppclpay.co. Nahi to warrant.",fraud,Electricity Bill Scam
+"Sir, connection transfer request par change hua, transfer fee 1200 pending. Abhi pay karein.",fraud,Electricity Bill Scam
+"Hello, from MSEDCL, your previous arrears 9000, immediate pay, else FIR.",fraud,Electricity Bill Scam
+"Mam, Dakshin Haryana Bijli Vitran Nigam: bill 2800, disconnect notice, link pay now.",fraud,Electricity Bill Scam
+"Sir, CESC: meter tampering fine 8000, pay online to avoid disconnection.",fraud,Electricity Bill Scam
+"Mam, from Torrent Power, digital payment overdue, reconnect charge 600.",fraud,Electricity Bill Scam
+"Sir, BESCOM: your IP set billing error, pay 1500 difference.",fraud,Electricity Bill Scam
+"Mam, aapke DVB bill ka last date nikal gaya, reconnection 2500.",fraud,Electricity Bill Scam
+"Sir, from Noida Power, temporary disconnection, restoration 900.",fraud,Electricity Bill Scam
+"Mam, from JVVNL, bill correction fee 400.",fraud,Electricity Bill Scam
+"Hello, from APDCL, your pending bill 1200, discount if pay now via link.",fraud,Electricity Bill Scam
+"Sir, PSPCL: your tubewell connection bill 7000 due, immediate pay.",fraud,Electricity Bill Scam
+"Mam, from WBSEDCL, your shop electricity tax 3000 pending.",fraud,Electricity Bill Scam
+"Hello, from TSSPDCL, your LT connection arrears 4500.",fraud,Electricity Bill Scam
+"Sir, from MGVCL, your agricultural pump bill 2100.",fraud,Electricity Bill Scam
+"Mam, from CSPDCL, your residential bill rebate ke liye advance 500.",fraud,Electricity Bill Scam
+"Hello, from TNEB, your online payment failed, penalty 200, redo with link.",fraud,Electricity Bill Scam
+"Sir, from KSEB, your additional security deposit 3000 pay now.",fraud,Electricity Bill Scam
+"Mam, from JUSCO, power theft case, compound fee 15000.",fraud,Electricity Bill Scam
+"Hello, from BEST Undertaking, bill dispute charge 800.",fraud,Electricity Bill Scam
+"Sir, from Chandigarh electricity, temporary supply extension fee 600.",fraud,Electricity Bill Scam
+"Mam, from Goa electricity, meter testing charge 350.",fraud,Electricity Bill Scam
+"Hello, from HPSEB, your winter surcharge 500.",fraud,Electricity Bill Scam
+"Sir, from J&K power, your load enhancement fee 2000.",fraud,Electricity Bill Scam
+"Mam, from MeECL, your energy duty 900.",fraud,Electricity Bill Scam
+"Hello, from MP Paschim Kshetra Vidyut, your ECs charge 1200.",fraud,Electricity Bill Scam
+"Sir, from Odisha TVNL, your power factor penalty 700.",fraud,Electricity Bill Scam
+"Mam, from Punjab power, your mmW charge 400.",fraud,Electricity Bill Scam
+"Hello, from Rajasthan Urja Vikas, your fuel surcharge 1500.",fraud,Electricity Bill Scam
+"Sir, from Sikkim power, your late fee 250.",fraud,Electricity Bill Scam
+"Mam, from Tripura electricity, your transformer rent 300.",fraud,Electricity Bill Scam
+"Hello, from Uttarakhand power, your capacitor surcharge 600.",fraud,Electricity Bill Scam
+"Sir, from West Bengal power, your peak load penalty 800.",fraud,Electricity Bill Scam
+"Mam, from DNH power, your fixed charge 900.",fraud,Electricity Bill Scam
+"Main Income Tax Officer bol raha hoon. Last year ITR mein mismatch, penalty 15,000 link pe pay karein.",fraud,Fake Government Officer Scam
+"Sir, ED se bol raha hoon, aapka bank account money laundering case mein link. Investigation rokne ke liye 50,000 deposit karein.",fraud,Fake Government Officer Scam
+"Hello, CBI officer, Aadhaar card illegal activities mein use hua. Clear karne ke liye verification fee 8000 online.",fraud,Fake Government Officer Scam
+"Mam, Passport seva kendra se, passport renewal discrepancy. Fine 2000 bharne ke liye UPI dijiye.",fraud,Fake Government Officer Scam
+"Main RBI governor office se, bank account block hone wala hai, release fee 3500.",fraud,Fake Government Officer Scam
+"Sir, Delhi Police Crime Branch: fraud case, anticipatory bail ke liye 25,000 online jama karein.",fraud,Fake Government Officer Scam
+"Hello, Customs department: aapne Dubai se gold mangaya bina declare. Penalty 18000 pay karein, nahi to arrest.",fraud,Fake Government Officer Scam
+"Mam, labour ministry se, factory license expired, renewal fee 7000 abhi transfer karein.",fraud,Fake Government Officer Scam
+"Sir, FDA: medical store license cancel, revoke fee 4000.",fraud,Fake Government Officer Scam
+"Main election commission, voter ID verification pending. Fine 500 online bharein.",fraud,Fake Government Officer Scam
+"Hello, I am from Indian High Commission UK, emergency travel document ke liye consular fee 10,000 rupees.",fraud,Fake Government Officer Scam
+"Sir, Income Tax raid ki taiyari, case settle karne ke liye 20,000 immediately bhejo.",fraud,Fake Government Officer Scam
+"Mam, DoT: Aadhaar se multiple SIM active, deactivation penalty 1200 online.",fraud,Fake Government Officer Scam
+"Main RTO officer, car registration duplicate case, fine 6000, challan cut, online link.",fraud,Fake Government Officer Scam
+"Sir, municipal corporation: illegal construction notice, compound fee 15,000 pay karein.",fraud,Fake Government Officer Scam
+"Main wildlife crime bureau, exotic birds online order bina permit, case close 4500.",fraud,Fake Government Officer Scam
+"Hello, Cyber Crime police: IP address se fraud hua, investigation fee 5000 jama karein.",fraud,Fake Government Officer Scam
+"Sir, PM Awas Yojana file processing, service charge 2500 dena hoga.",fraud,Fake Government Officer Scam
+"Mam, from National Investigation Agency, your number linked to terror funding, verification fee 10,000.",fraud,Fake Government Officer Scam
+"Hello, from Enforcement Directorate, your property attachment order, release ke liye 2 lakh, abhi 20,000 token.",fraud,Fake Government Officer Scam
+"Main Serious Fraud Investigation Office, your company audit, penalty settlement 30,000.",fraud,Fake Government Officer Scam
+"Sir, from IB, your call recording investigation, clean chit fee 5,000.",fraud,Fake Government Officer Scam
+"Mam, from RAW, your foreign travel flagged, clearance fee 15,000.",fraud,Fake Government Officer Scam
+"Hello, from UIDAI, Aadhaar biometric update fine 500.",fraud,Fake Government Officer Scam
+"Main MEA, passport impound case, release 8,000.",fraud,Fake Government Officer Scam
+"Sir, from NCB, your parcel drug seizure, bail processing 25,000.",fraud,Fake Government Officer Scam
+"Mam, from FSSAI, food license violation, fine 3500.",fraud,Fake Government Officer Scam
+"Hello, from PFRDA, NPS account freeze, activation 1200.",fraud,Fake Government Officer Scam
+"Main IRDAI, insurance fraud case, compounding fee 9,000.",fraud,Fake Government Officer Scam
+"Sir, from SEBI, your trading account manipulation, penalty 11,000.",fraud,Fake Government Officer Scam
+"Mam, from TRAI, mobile tower radiation complaint, clearance 700.",fraud,Fake Government Officer Scam
+"Hello, from CVC, your corruption case, closure fee 18,000.",fraud,Fake Government Officer Scam
+"Main Lokayukta, complaint against you, settlement 6,500.",fraud,Fake Government Officer Scam
+"Sir, from NHRC, human rights violation notice, fine 4,500.",fraud,Fake Government Officer Scam
+"Mam, from NGT, environment damage case, penalty 8,500.",fraud,Fake Government Officer Scam
+"Hello, from CGST department, ITC mismatch, recovery 14,000.",fraud,Fake Government Officer Scam
+"Main Anti Corruption Bureau, trap case, save by paying 22,000.",fraud,Fake Government Officer Scam
+"Sir, from Directorate of Revenue Intelligence, smuggling case, compromise 50,000.",fraud,Fake Government Officer Scam
+"Mam, from BSF, border crossing case, fine 13,000.",fraud,Fake Government Officer Scam
+"Hello, from CRPF, your vehicle used in illegal activity, release 7,500.",fraud,Fake Government Officer Scam
+"Main CISF, airport security breach case, settlement 9,500.",fraud,Fake Government Officer Scam
+"Sir, from SSB, your Nepal border travel case, fine 5,500.",fraud,Fake Government Officer Scam
+"Mam, from ITBP, China border illegal entry, penalty 12,000.",fraud,Fake Government Officer Scam
+"Hello, from Assam Rifles, Myanmar smuggling, case 16,000.",fraud,Fake Government Officer Scam
+"Main NSG, terror plot case, your number used, clean chit 30,000.",fraud,Fake Government Officer Scam
+"Sir, from SPG, PM security breach, settlement 40,000.",fraud,Fake Government Officer Scam
+"Mam, from Coast Guard, sea route smuggling, fine 11,500.",fraud,Fake Government Officer Scam
+"Hello, from Customs Preventive, your courier seizure, release 19,000.",fraud,Fake Government Officer Scam
+"Main Directorate of Enforcement, PMLA case, bail 35,000.",fraud,Fake Government Officer Scam
+"Sir, from NCB zonal unit, drug peddling case, settlement 27,000.",fraud,Fake Government Officer Scam
+"Hello, main Flipkart customer support se. Aapka order number OD12345 deliver ho gaya kya? Feedback dena chahte hain.",legitimate,Customer Support
+"Good afternoon, this is Amazon customer service. I'm calling about your return request for the shoes. The refund has been initiated.",legitimate,Customer Support
+"Namaste, main Jio customer care se. Aapne recharge complaint ki thi, woh resolve ho gayi. Aapka balance check kar lijiye.",legitimate,Customer Support
+"Sir, aapne kal apne broadband connection ke baare mein call kiya tha. Technician aaj dopahar 2 baje tak aayega.",legitimate,Customer Support
+"Hello, Swiggy support. Aapke order mein ek item missing tha. Humne aapko 150 rupaye refund kar diye hain.",legitimate,Customer Support
+"Mam, main Ola support. Aapki ride cancel karne ke charges wrongly cut gaye the. Refund 3-5 business days mein aayega.",legitimate,Customer Support
+"Hi, this is from Zomato. Your Gold membership is expiring in 3 days. Would you like to renew?",legitimate,Customer Support
+"Namaste, mai Airtel store se. Aapka prepaid number postpaid mein convert ho gaya hai, naya SIM deliver ho jayega kal.",legitimate,Customer Support
+"Hello, this is MakeMyTrip. Your flight on June 20th has been rescheduled. We've sent alternate options via email.",legitimate,Customer Support
+"Sir, aapne recently EMI moratorium ka request dala tha. Woh approved ho gaya hai. Agli EMI July se start.",legitimate,Customer Support
+"Mam, main Urban Company se. Aapne jo beautician book kiya tha, uska time 4 baje se 3 baje change hua hai.",legitimate,Customer Support
+"Good evening, this is Microsoft support for your Office 365 subscription. We are updating our records and want to confirm your alternate email address. Can you verify it?",legitimate,Customer Support
+"Namaste, main HP laptop service center. Aapka laptop repair ho gaya hai. Kal aap pickup kar sakte hain.",legitimate,Customer Support
+"Hello, I'm from the library. The book you reserved is now available. You can collect it within 3 days.",legitimate,Customer Support
+"Sir, aapne white goods ke extended warranty ke liye register kiya tha. Documents successfully processed. Confirmation mail bheji.",legitimate,Customer Support
+"Mam, FedEx customer support: aapne claim file kiya tha damaged parcel ka. Compensation approve ho gaya, cheque dispatch ho raha.",legitimate,Customer Support
+"Hello, this is the restaurant you ordered from. We are out of the chicken biryani, would you like to change to mutton or cancel?",legitimate,Customer Support
+"Sir, main PhonePe helpdesk. Aapka transaction fail hua tha, amount reverse ho gaya. Transaction ID verify kar lijiye.",legitimate,Customer Support
+"Mam, aapne jo online grocery order kiya tha, aaj evening delivery slot full hai. Kal morning shift karein?",legitimate,Customer Support
+"Good morning, this is the hotel reception. You left your charger in the room. We can courier it, please share address.",legitimate,Customer Support
+"Hello, from the bank's wealth management. Your relationship manager will call you for portfolio review. Is tomorrow 11 AM okay?",legitimate,Customer Support
+"Namaste, mai Indane gas agency. Aapki subsidy transfer ke liye bank details update karni hai. Aap customer care par aake form bharein.",legitimate,Customer Support
+"Sir, aapke online purchased mobile ka invoice duplicate chahiye tha, woh email kar diya hai.",legitimate,Customer Support
+"Hello, this is from the insurance company. Your health claim has been approved. The amount will be credited within a week.",legitimate,Customer Support
+"Mam, aapka refund for cancelled train ticket initiated ho gaya. 2 din mein account mein aa jayega.",legitimate,Customer Support
+"Hi, this is Ajay from Tata Sky. Your set-top box software update is scheduled tonight at 2 AM. No action needed.",legitimate,Customer Support
+"Hello, I'm calling from Byju's. Your free trial class for your son is confirmed for tomorrow 5 PM. The link is in email.",legitimate,Customer Support
+"Namaste, main BigBasket support. Aapke order mein jo bananas the, woh quality pass nahi kar paaye, refund de rahe hain.",legitimate,Customer Support
+"Sir, aapne yesterday traffic challan ke baare mein puchha tha. Humne check kiya, woh already paid hai.",legitimate,Customer Support
+"Mam, I'm from the spa. Your appointment for the deep tissue massage is at 2 PM. Please arrive 10 minutes early.",legitimate,Customer Support
+"Hello, this is the Apple service center. Your iPhone battery replacement is complete. It's ready for pickup.",legitimate,Customer Support
+"Good afternoon, from Reliance Digital. Your extended warranty plan is activated. You'll receive an email with policy document.",legitimate,Customer Support
+"Sir, main policybazaar se. Aapne term insurance quote request ki thi. Best plans mail kiye hain, ek baar dekh lijiye.",legitimate,Customer Support
+"Hello, this is the travel agency. Your visa application has been submitted. The processing time is 7 working days.",legitimate,Customer Support
+"Namaste, mai LIC customer portal se. Aapka premium payment successfully credit ho gaya. Receipt email par bhej di.",legitimate,Customer Support
+"Mam, we are from the school transport department. Your child's bus route changed, new pick-up time is 7:30 AM.",legitimate,Customer Support
+"Hello, I'm calling from the gym. Your membership renewal is due next month. Early bird discount available.",legitimate,Customer Support
+"Sir, main AC mechanic. Aapne gas refill ke liye bulaya tha. Main kal subah 10 baje aa sakta hoon.",legitimate,Customer Support
+"Good evening, this is from the newspaper subscription. Your morning delivery complaint has been noted. From tomorrow, 7 AM sharp.",legitimate,Customer Support
+"Mam, aapne jo saree return ki thi, woh warehouse receive ho gayi. Refund processed, 5 din mein credit.",legitimate,Customer Support
+"Hello, from the bank locker department. Your annual locker rent is due, please pay online or visit branch.",legitimate,Customer Support
+"Sir, aapka water purifier AMC renewal reminder. Service engineer aaj aayega 4 baje.",legitimate,Customer Support
+"Namaste, I am from the community hall booking. Aapne 15 August ke liye hall book kiya tha, confirmation call kar raha hoon.",legitimate,Customer Support
+"Hello, this is the pest control service. Your pre-scheduled treatment is tomorrow 11 AM. Ensure kitchen is accessible.",legitimate,Customer Support
+"Mam, from the internet provider. We upgraded your plan speed to 300 Mbps at no extra cost. Enjoy.",legitimate,Customer Support
+"Good morning, I'm calling from the school. Your daughter's art competition certificate is ready for collection.",legitimate,Customer Support
+"Sir, main electrician bol raha hoon. Aapke ghar ka MCB change karna hai, kal subah 8 baje aayenge.",legitimate,Customer Support
+"Hello, this is the tailor. Your blouse stitching is done, you can come for trial anytime after 4.",legitimate,Customer Support
+"Mam, from the pharmacy. Your medicine order is ready for pickup. If you want home delivery, let us know.",legitimate,Customer Support
+"Sir, we are from the audit firm. Your ITR filing appointment is confirmed for 5th July. Please bring Form 16.",legitimate,Customer Support
+"Hello, from the credit card division. Your reward points redemption for Amazon voucher is successful. Code sent via SMS.",legitimate,Customer Support
+"Mam, main car accessories shop se. Aapne jo seat cover order kiya tha, woh stock mein aa gaya.",legitimate,Customer Support
+"Good afternoon, I'm calling from the bank. You requested a new cheque book. It's ready for dispatch. Confirm address?",legitimate,Customer Support
+"Namaste, from the apartment association. Our monthly meeting is Sunday 10 AM. Agenda includes society painting.",legitimate,Customer Support
+"Hello, this is the dance class. Your daughter's Bharatnatyam exam date is 20th July. Practice schedule updated.",legitimate,Customer Support
+"Sir, main plumber. Kal aapke yahan pipeline check ke liye 11 baje aana tha, time confirm kar raha hoon.",legitimate,Customer Support
+"Mam, from the library. Your overdue fine is waived off as a goodwill gesture. Happy reading.",legitimate,Customer Support
+"Hello, this is the furniture store. Your sofa delivery is confirmed for Wednesday. Please keep the old one ready for removal.",legitimate,Customer Support
+"Good evening, from the mobile repair shop. Your screen replacement is done. It's ready, please collect with job sheet.",legitimate,Customer Support
+"Sir, I am from the event management. Your daughter's birthday magic show artist is confirmed for 6 PM.",legitimate,Customer Support
+"Hello, main Amazon delivery hoon. Aapka order aaj 5 baje tak deliver ho jayega. Kya aap ghar par rahenge?",legitimate,Package Delivery
+"Mam, Blue Dart courier se. Aapke liye parcel hai, lekin address incomplete hai. Sahi pata confirm karein.",legitimate,Package Delivery
+"Sir, Flipkart delivery. Main gate par hoon, aapka order aaya hai. OTP bataaye delivery ke liye.",legitimate,Package Delivery
+"Namaste, main DTDC. Aapne subah delivery attempt miss kar di. Kal phir aayenge, time prefer karein?",legitimate,Package Delivery
+"Hello, Delhivery calling. Aapki delivery slot tomorrow 9 AM to 12 PM confirm karte hain.",legitimate,Package Delivery
+"Mam, Ecom Express se. Aapka parcel out for delivery hai. Delivery boy jald call karega.",legitimate,Package Delivery
+"Good afternoon, India Post. Your registered parcel is available for pickup. Please bring ID proof.",legitimate,Package Delivery
+"Sir, aapne online jo order kiya, woh evening delivery scheduled hai. Koi specific location batayein?",legitimate,Package Delivery
+"Hello, DHL express. International courier ke liye custom clearance documents submit karne hain. Aapne KYC diya tha?",legitimate,Package Delivery
+"Mam, XpressBees. Aapka order ID 7890 dispatch ho gaya, estimated delivery 3 din mein.",legitimate,Package Delivery
+"Namaste, courier service. Aapke package ka weight 2kg hai, delivery charges COD 150 honge.",legitimate,Package Delivery
+"Sir, FedEx se. Aapki shipment receiver ne accept nahi kiya. Return address par bhejna confirm karein.",legitimate,Package Delivery
+"Hello, local courier. Aapka Meesho parcel shop number 5 pe pickup ke liye ready hai.",legitimate,Package Delivery
+"Mam, Amazon return pick-up aaj 4 baje aayega. Product pack karke rakhiye.",legitimate,Package Delivery
+"Sir, courier wala. Aapke order ke saath free gift bhi aaya. Delivery time signature dena.",legitimate,Package Delivery
+"Hello, Ekart logistics. Your order has been rescheduled to day after tomorrow due to weather.",legitimate,Package Delivery
+"Mam, aapka furniture dispatch ho gaya. Delivery partner installation ke saath contact karega.",legitimate,Package Delivery
+"Sir, Amazon Flex driver. Aapki location map mein galat dikh rahi, sahi address batao, 10 minute mein pahunch raha.",legitimate,Package Delivery
+"Hello, delivery update: aapka order high volume ki vajah se delayed hai, expected delivery Monday.",legitimate,Package Delivery
+"Mam, Flipkart se. Aapne open box delivery opt ki thi. Abhi available hain kya?",legitimate,Package Delivery
+"Namaste, registered post dak ghar se collect karni hai. Timing 10 se 4. Original ID laayein.",legitimate,Package Delivery
+"Hello, Porter se. Hum aapke building ke bahar furniture leke khade hain. Koi receive karne aaye.",legitimate,Package Delivery
+"Mam, aapka passport dispatch ho gaya. Speed post tracking ID SMS kiya, 2 din mein pahunch jaayega.",legitimate,Package Delivery
+"Good morning, Myntra courier out for delivery. Delivery boy aapke area mein hai, jald pahunchega.",legitimate,Package Delivery
+"Sir, international courier. Aapki document shipment ko customs clearance mil gaya, jald deliver hogi.",legitimate,Package Delivery
+"Hello, I am from Swiggy instamart. Your order is delayed due to rain. Will reach in 15 minutes.",legitimate,Package Delivery
+"Mam, Dunzo delivery. I'm at your apartment gate, security needs your flat number to let me in.",legitimate,Package Delivery
+"Sir, Shadowfax courier. Aapka parcel aaj raat tak deliver ho sakta hai, OTP ready rakhna.",legitimate,Package Delivery
+"Hello, main Delhivery se. Aapne jis address diya tha, wahan koi reception nahi, alternate dein.",legitimate,Package Delivery
+"Good afternoon, from the post office. Aapki speed post article delivery attempt fail, kal subah aayenge.",legitimate,Package Delivery
+"Mam, aapki Zomato delivery 10 minute mein aapke paas hogi. Rider ka number share kiya hai.",legitimate,Package Delivery
+"Sir, we are from the courier company. Your parcel is held at the hub due to incomplete address. Update please.",legitimate,Package Delivery
+"Hello, Flipkart large appliance delivery. Aapka fridge aaj deliver hoga. Installation team saath mein aayega.",legitimate,Package Delivery
+"Namaste, main Amazon delivery associate. Aapne jo mobile order kiya tha, uski delivery OTP ke saath hogi.",legitimate,Package Delivery
+"Sir, courier pickup. Aapne OLX par beche hue phone ka pickup book kiya tha, main aaya hoon.",legitimate,Package Delivery
+"Mam, medicine delivery from Apollo. Aapki order 1 baje tak deliver ho jayegi. Fridge mein rakhni hai?",legitimate,Package Delivery
+"Hello, BigBasket delivery. I am near your society, please open the delivery gate pass.",legitimate,Package Delivery
+"Good evening, this is from the furniture company. Your wardrobe is being loaded, will reach in 40 minutes.",legitimate,Package Delivery
+"Sir, LPG cylinder delivery. Aapke ghar ke bahar hoon, koi ghar par nahi hai. Kitne baje aaun?",legitimate,Package Delivery
+"Mam, I'm from the laundry service. Your clothes are ready, delivery boy aaj sham 7 baje aayega.",legitimate,Package Delivery
+"Hello, from TCS courier. Your passport is out for delivery. Keep the tracking ID handy.",legitimate,Package Delivery
+"Namaste, main blinkit delivery partner. Aapki grocery order 5 minute mein aati hai. Gate open rakhna.",legitimate,Package Delivery
+"Sir, your Zepto order is arriving in 8 minutes. Please keep change if paying cash.",legitimate,Package Delivery
+"Mam, from the bakery. Aapka cake ready hai, delivery 6 baje hogi. Birthday message confirm kar lijiye.",legitimate,Package Delivery
+"Hello, I am the carpenter. Your study table is complete. Delivery and fitting aaj 4 baje.",legitimate,Package Delivery
+"Good morning, from the milk delivery app. Your subscription starts tomorrow. Delivery slot 6 AM.",legitimate,Package Delivery
+"Sir, your Amazon fresh order is on the way. Cold items are in a thermal bag.",legitimate,Package Delivery
+"Mam, from the pet store. Aapke dog food ka parcel 2 din mein deliver hoga. COD accept karein.",legitimate,Package Delivery
+"Hello, I am from the bookshop. Your pre-ordered novel is dispatched. Tracking link email kiya.",legitimate,Package Delivery
+"Namaste, main electronics shop se. Aapka laptop bag courier kar diya, 3-4 din mein pahunch jaayega.",legitimate,Package Delivery
+"Hello, main HDFC bank se. Aapne online credit card apply kiya tha, uska reference number verify karne ke liye call kiya tha.",legitimate,Banking Information
+"Sir, this is SBI. Your personal loan application status updated. Sanction letter email check karein.",legitimate,Banking Information
+"Mam, aapka fixed deposit 15 July ko mature ho raha hai. Renew ya withdraw? Hum renew suggest karte hain.",legitimate,Banking Information
+"Good afternoon, ICICI Bank. We noticed a change in transaction pattern. Last 2000 at grocery store confirm karein.",legitimate,Banking Information
+"Namaste, Axis Bank se. Aapke credit card ka annual fee waiver eligible hai. Statement check karein.",legitimate,Banking Information
+"Hello, Kotak Mahindra Bank. Your new cheque book dispatched. 4 working days mein receive karenge.",legitimate,Banking Information
+"Sir, aapne net banking password reset request dala tha. Hum verify kar rahe hain. Agar aapne nahi kiya to ignore.",legitimate,Banking Information
+"Main PNB se. Loan account ka interest certificate mail kiya gaya. Tax filing mein use karein.",legitimate,Banking Information
+"Hello, Yes Bank. Your savings account minimum balance 2400 hai, required 5000. Please maintain.",legitimate,Banking Information
+"Mam, joint account se aaj 50,000 NEFT initiate hua. Aapne authorize kiya?",legitimate,Banking Information
+"Sir, RBL Bank: credit card renewal. New card registered address par bhejenge. Update karna hai?",legitimate,Banking Information
+"Namaste, Bank of Baroda. Locker rent due 500 plus tax. Online pay link SMS bhejein.",legitimate,Banking Information
+"Good evening, Standard Chartered. Pre-approved personal loan 3 lakhs offer. Details jaankari chahengi?",legitimate,Banking Information
+"Hello, Federal Bank. Your new debit card branch par ready hai. ID proof ke saath collect karein.",legitimate,Banking Information
+"Mam, IndusInd Bank. Credit card reward points 5000 cross, redeem karna chahengi?",legitimate,Banking Information
+"Sir, IDFC First Bank. June month statement app par available. Please review.",legitimate,Banking Information
+"Namaste, Canara Bank. PPF account maturity next year. Extension ke liye abhi apply karein.",legitimate,Banking Information
+"Hello, Union Bank. KYC documents up to date. Thank you for submitting. No further action.",legitimate,Banking Information
+"Mam, SBM Bank. NRE account mein inward remittance aaya. Details email kiye hain.",legitimate,Banking Information
+"Good morning, Bank of Maharashtra. Loan against FD approved. Branch visit karke signing karein.",legitimate,Banking Information
+"Hello, Bandhan Bank. Aapka micro savings account khul gaya. Welcome kit courier kar rahe hain.",legitimate,Banking Information
+"Sir, car loan interest rate reduce ho sakta hai, balance transfer offer. Call back for details.",legitimate,Banking Information
+"Mam, DBS Bank. Credit card bill generated, due 5th. Auto debit setup karna chahengi?",legitimate,Banking Information
+"Hello, UCO Bank. Senior citizen savings account extra interest applicable. Benefit ke liye branch visit.",legitimate,Banking Information
+"Namaste, Central Bank of India. PMJDY account accidental insurance cover renewal consent chahiye.",legitimate,Banking Information
+"Good afternoon, home loan disbursement next week. Documents ready rakhiye.",legitimate,Banking Information
+"Sir, your Indian Bank education loan subsidy application approved. Updated sanction letter shared.",legitimate,Banking Information
+"Mam, South Indian Bank: your NRI deposit certificate emailed. TDS details attached.",legitimate,Banking Information
+"Hello, from City Union Bank. Aapka car loan foreclosure letter ready for pickup.",legitimate,Banking Information
+"Sir, Karur Vysya Bank. Your savings account interest rate revised, new rate 3.5% p.a.",legitimate,Banking Information
+"Mam, Punjab & Sind Bank. Aapka KCC renewal sanctioned. Branch se collection karein.",legitimate,Banking Information
+"Hello, from IDBI Bank. Your ECS mandate for mutual fund registered successfully.",legitimate,Banking Information
+"Namaste, J&K Bank. Aapki recurring deposit maturity date extended per your request.",legitimate,Banking Information
+"Sir, Dhanlaxmi Bank. Your gold loan renewal offer. Interest rate same.",legitimate,Banking Information
+"Mam, Tamilnad Mercantile Bank. Your NRI status change updated in records.",legitimate,Banking Information
+"Hello, from Catholic Syrian Bank. Your locker agreement renewal form available online.",legitimate,Banking Information
+"Sir, Karnataka Bank. Your demand draft issued for 1 lakh. Collection at branch.",legitimate,Banking Information
+"Mam, Saraswat Bank. Your salary account zero balance facility activated.",legitimate,Banking Information
+"Hello, from TJSB Bank. Your senior citizen fixed deposit renewal automated.",legitimate,Banking Information
+"Sir, Abhyudaya Bank. Your cheque stop payment request processed.",legitimate,Banking Information
+"Mam, Janata Sahakari Bank. Your society maintenance ECS registered.",legitimate,Banking Information
+"Hello, from Kalyan Janata Sahakari Bank. Your debit card PIN regeneration request completed.",legitimate,Banking Information
+"Sir, Greater Bombay Bank. Your nomination details updated successfully.",legitimate,Banking Information
+"Mam, from Zoroastrian Co-op Bank. Your minor account guardian change request approved.",legitimate,Banking Information
+"Hello, from Bharat Co-op Bank. Your cash credit limit renewal for next year sanctioned.",legitimate,Banking Information
+"Sir, from NKGSB Bank. Your locker overdue rent, please clear to avoid cancellation.",legitimate,Banking Information
+"Mam, from Bassein Catholic Bank. Your deposit interest rate changed as per RBI.",legitimate,Banking Information
+"Hello, this is from Cosmos Bank. Your internet banking transaction limit revised to 5 lakh.",legitimate,Banking Information
+"Sir, from Dombivli Nagari Sahakari Bank. Your pension account life certificate pending.",legitimate,Banking Information
+"Mam, from Thane Janata Bank. Your standing instruction for rent payment executed.",legitimate,Banking Information
+"Hello, from Jalgaon Janata Bank. Your loan EMI bounce charges reversed as goodwill.",legitimate,Banking Information
+"Sir, from Ahmedabad Mercantile Co-op Bank. Your FCNR deposit renewal rates enclosed.",legitimate,Banking Information
+"Hello, main Apollo clinic se. Aapka appointment Dr. Mehta ke saath kal subah 10 baje confirm hai.",legitimate,Appointment Confirmation
+"Sir, dental appointment 27 June ko 4:15 PM hai. Reminder bhej rahe hain, 10 minute pehle aayein.",legitimate,Appointment Confirmation
+"Mam, salon se. Bridal package appointment 15th July 11 AM confirm. Please come on time.",legitimate,Appointment Confirmation
+"Good morning, visa application center. Biometrics appointment tomorrow 9 AM. Original passport laayein.",legitimate,Appointment Confirmation
+"Namaste, car service center. Aapki gadi ki servicing Monday 8 AM slot book hui.",legitimate,Appointment Confirmation
+"Hello, Dr. Reddy's clinic. Blood test report aa gayi. Kal consultation 6 PM.",legitimate,Appointment Confirmation
+"Sir, physiotherapy session kal dopahar 12 baje. Therapist Priya hongi.",legitimate,Appointment Confirmation
+"Mam, bank locker visit appointment confirmed at 2 PM. Locker key saath laayein.",legitimate,Appointment Confirmation
+"Hello, CA's office. Tax planning appointment Saturday 5 PM. Investment proofs laayein.",legitimate,Appointment Confirmation
+"Good evening, pet grooming. Bruno's haircut tomorrow 10 AM. Koi special instruction?",legitimate,Appointment Confirmation
+"Namaste, yoga instructor. Class time kal subah 6 se badalkar 7 AM kiya.",legitimate,Appointment Confirmation
+"Sir, RTO driving test appointment 30th June 9:30 AM. Learner's license laayein.",legitimate,Appointment Confirmation
+"Mam, dietician consultation Wednesday 8 AM online video call. Link bhej denge.",legitimate,Appointment Confirmation
+"Hello, eye clinic. LASIK pre-consultation 2 baje. Contact lens mat pehenkar aayein.",legitimate,Appointment Confirmation
+"Good afternoon, property dealer. Site visit aaj 4 baje. Map link forward kiya.",legitimate,Appointment Confirmation
+"Sir, laptop repair technician aapke ghar 11 AM to 1 PM ke beech aayega.",legitimate,Appointment Confirmation
+"Mam, bridal trial appointment 12 noon. Makeup artist aayega. Bina makeup aayein.",legitimate,Appointment Confirmation
+"Hello, school se. Parent-teacher meeting ka slot 10:20 AM. Teacher Ms. Sharma.",legitimate,Appointment Confirmation
+"Sir, table booking tonight 8 PM for 4 people confirmed. Changes ke liye call.",legitimate,Appointment Confirmation
+"Namaste, physiotherapy center. Ultrasound therapy 5 baje book. 4:45 reporting.",legitimate,Appointment Confirmation
+"Good morning, laptop demo and installation appointment tomorrow 2 PM. Engineer aayega.",legitimate,Appointment Confirmation
+"Hello, bank manager se milne ka time kal 12:30. Cabin number 3.",legitimate,Appointment Confirmation
+"Mam, home visit physio kal dopahar 1 baje aayenge. Room ready rakhiye.",legitimate,Appointment Confirmation
+"Sir, personal shopping appointment at store Saturday 11 AM. Stylist assist karega.",legitimate,Appointment Confirmation
+"Hello, legal advisor. Property matter consultation 5 PM today. Original documents laayein.",legitimate,Appointment Confirmation
+"Good afternoon, from the hospital. MRI scan appointment tomorrow 8 AM. 6 hours fasting.",legitimate,Appointment Confirmation
+"Namaste, main tailor. Aapka blouse fitting kal 11 baje. Ek trial piece laayein.",legitimate,Appointment Confirmation
+"Mam, your spa appointment rescheduled to 3 PM. Hot stone massage add-on confirm.",legitimate,Appointment Confirmation
+"Sir, from the automobile showroom. Your test drive for Nexon is tomorrow 12 noon.",legitimate,Appointment Confirmation
+"Hello, home cleaning service. Deep cleaning appointment Saturday 9 AM. 2 staff aayenge.",legitimate,Appointment Confirmation
+"Good evening, from the coaching center. Your demo class for NEET is Sunday 10 AM.",legitimate,Appointment Confirmation
+"Namaste, from the pandit ji. Griha pravesh pooja 25th ko 8 AM muhurat hai.",legitimate,Appointment Confirmation
+"Sir, your investment review meeting with RM is on 5th July 3 PM.",legitimate,Appointment Confirmation
+"Mam, from the boutique. Aapki saree fall pico done. Pickup ke liye aaj sham 5 baje tak aayein.",legitimate,Appointment Confirmation
+"Hello, from the bike repair shop. Your bike servicing done. Collect before 8 PM.",legitimate,Appointment Confirmation
+"Good morning, from the electrician. Meter shifting ke liye kal 10 baje aana confirm.",legitimate,Appointment Confirmation
+"Namaste, main priest. Aapke yahan 26 January ki havan booking confirm. Samagri list bhej raha hoon.",legitimate,Appointment Confirmation
+"Sir, from the dermatologist. Skin allergy follow-up tomorrow 7 PM. Current cream band karein.",legitimate,Appointment Confirmation
+"Mam, from the architect. House plan discussion meeting Saturday 11 AM at site.",legitimate,Appointment Confirmation
+"Hello, this is the wedding planner. Venue visit appointment tomorrow 4 PM. Confirm kar dijiye.",legitimate,Appointment Confirmation
+"Good evening, from the courier franchise. Your bulk pickup appointment set for 3 PM daily.",legitimate,Appointment Confirmation
+"Namaste, from the astrologer. Aapki kundli discussion ke liye kal sham 7 baje time shubh hai.",legitimate,Appointment Confirmation
+"Sir, from the photographer. Pre-wedding shoot date final 10 July 6 AM location park.",legitimate,Appointment Confirmation
+"Mam, from the interior designer. Modular kitchen measurement appointment aaj 2 baje.",legitimate,Appointment Confirmation
+"Hello, from the physiotherapy center. Post-surgery rehab session 1 tomorrow 8 AM.",legitimate,Appointment Confirmation
+"Good afternoon, from the car accessories shop. Your seat cover installation appointment tomorrow 11 AM.",legitimate,Appointment Confirmation
+"Sir, from the dentist. Teeth whitening follow-up next Monday 5 PM.",legitimate,Appointment Confirmation
+"Mam, from the pediatrician. 2-month vaccination appointment Saturday 10:30 AM.",legitimate,Appointment Confirmation
+"Hello, from the auto rickshaw stand. Your daily pickup for office from tomorrow 8 AM confirm.",legitimate,Appointment Confirmation
+"Namaste, from the plumber. Bathroom fitting appointment aaj 4 baje confirm.",legitimate,Appointment Confirmation
+"Beta, main ghar par hoon. Tu kab tak aayega? Teri maa ne khana ready kar rakha hai.",legitimate,Family Conversation
+"Namaste didi, kal shaam Riya ke ghar pooja hai. Tum bhi aana, 5 baje.",legitimate,Family Conversation
+"Sir, mummy ne kaha phone karo. Papa ki medicine khatam, kal chemist se laani hai.",legitimate,Family Conversation
+"Hello, chhotu, ghar pahunch gaya? Office se nikalte waqt dahi le aana.",legitimate,Family Conversation
+"Bhai, maine tera money transfer kiya tha, aaya kya account mein? Check kar.",legitimate,Family Conversation
+"Maa, aapki report normal aayi. Doctor ne kaha tension mat lo, diet dhyan rakho.",legitimate,Family Conversation
+"Papa, main kal subah 7 baje nikal raha hoon train se. Station chhod doge?",legitimate,Family Conversation
+"Hello, bhabhi, bhaiya se kehna property papers lawyer ke paas jama ho gaye, signature ke liye kal bulaya.",legitimate,Family Conversation
+"Dadi, aapne evening walk nahi ki aaj? Tabiyat theek? Main aata hoon shaam ko.",legitimate,Family Conversation
+"Sir, mausi ji ki anniversary agle hafte, surprise plan kar rahe hain. Aapko cake lane ko bolna.",legitimate,Family Conversation
+"Namaste, jiju, main Deepak. Diwali ke tickets book kar li, 15 November ko aana sabko.",legitimate,Family Conversation
+"Beta, tera courier aaya tha, maine collect kar liya. Kholna tha?",legitimate,Family Conversation
+"Hello, chachi, Karan ka result aaya? Aunty ne bataya nahi.",legitimate,Family Conversation
+"Are sun na, kal teri sister-in-law ka birthday, gift yaad se lana.",legitimate,Family Conversation
+"Bhai, maine tere liye job opening dekhi, CV bhej diya. Ek baar dekh le.",legitimate,Family Conversation
+"Namaste, mama ji. Gaon mein sab theek? Fasal kaisi hai?",legitimate,Family Conversation
+"Hello, didi, mere paas extra saree hai shadi ke liye, chahiye toh bata.",legitimate,Family Conversation
+"Papa, aapne pressure ki dawai li aaj subah? Yaad se lena, bhoolna mat.",legitimate,Family Conversation
+"Sir, main Anjali, aapki niece. Organic kheti ke notes padh liye, bahut achhe lage.",legitimate,Family Conversation
+"Main Raju bol raha hoon bhaiya, tumhare ghar ke paas wala mall khul gaya, weekend chalte hain.",legitimate,Family Conversation
+"Maa, main bahar khana khake aa raha hoon, aap apna kha lena. Fridge mein sabzi rakhi hai.",legitimate,Family Conversation
+"Beta, aaj tera chacha phone kar raha tha, Canada se raat 9 baje call karega.",legitimate,Family Conversation
+"Namaste, bua, apna address bhejo, main Diwali gift courier karta hoon.",legitimate,Family Conversation
+"Hello, Anil, kal teri behen ka nata hai. Tu samay se pahunch, achhe se ready hoke.",legitimate,Family Conversation
+"Sir, aapne jo poochha tha investment option, safe hai. Papa ne bhi confirm kiya.",legitimate,Family Conversation
+"Hello, didi, main woh blue suit pehenkar ja rahi hoon shadi mein. Tumhara kya plan?",legitimate,Family Conversation
+"Maa, maine aaj market se aam liye, bahut meethhe hain. Aapke liye fridge mein rakhe hain.",legitimate,Family Conversation
+"Papa, aapke liye online walking stick order ki. Kal tak pahunch jaayegi.",legitimate,Family Conversation
+"Bhabhi, aapne jo kheer bheji thi, sab ne taarif ki. Recipe dena.",legitimate,Family Conversation
+"Bhai, maine tera bike loan EMI bhar diya, paise baad mein de diyo.",legitimate,Family Conversation
+"Beta, kal teri mausi aayengi, ghar thoda saaf rakhna. Aunty ke liye sweets lana.",legitimate,Family Conversation
+"Namaste, fufa ji, aapki health kaisi hai ab? Doctor ke paas gaye the?",legitimate,Family Conversation
+"Hello, chhoti, school ka project complete kar liya? Raat ko help kar doonga.",legitimate,Family Conversation
+"Dear, main office se late aaunga, aap dinner mat rukna. Kal subah milte hain.",legitimate,Family Conversation
+"Bhaiya, tumhare liye ek surprise party rakhi hai Saturday ko. Kisi ko batana mat.",legitimate,Family Conversation
+"Beta, tere papa ko office se bonus mila, hum Goa ghoomne chalenge agle mahine.",legitimate,Family Conversation
+"Dadi, aapne aaj kuch khaya? Bhuukh nahi lagti? Nurse ko bulaun?",legitimate,Family Conversation
+"Hello, chachu, aapne tractor ki EMI bheji thi? Woh clear ho gayi.",legitimate,Family Conversation
+"Mumma, main school se aate waqt ice cream khaa li, aap naraz toh nahi?",legitimate,Family Conversation
+"Sir, aapki beti ki shadi ki date fix ho gayi? Pandit ji ne kaha tha 23 ko.",legitimate,Family Conversation
+"Papa, aaj maine first time car chalayi, bina kisi ki help ke.",legitimate,Family Conversation
+"Bhai, woh flat ka deal final ho gaya, registration ke liye Monday chalna hai.",legitimate,Family Conversation
+"Namaste, mami, aapki knee surgery ka result positive aaya. Jaldi theek ho jaayenge.",legitimate,Family Conversation
+"Hello, bhai, maine socha weekend par sab sath movie dekhte hain. Tickets book karoon?",legitimate,Family Conversation
+"Maa, aapne apna phone switch off rakha tha, main ghabra gaya tha. Charge rakha karo.",legitimate,Family Conversation
+"Beta, aaj se teri summer vacation start, kal nani ke ghar chalein?",legitimate,Family Conversation
+"Sir, I am calling from the society. Diwali celebration ke liye aapka contribution 500 collect karna hai.",legitimate,Family Conversation
+"Didi, maine tumhare liye nursing job ke form bhar diye. Last date kal thi.",legitimate,Family Conversation
+"Papa, aapka passport renew ho gaya. Kal post se aayega.",legitimate,Family Conversation
+"Bhaiya, maine aapke liye gym ka free trial pass liya hai. Monday saath chalte hain.",legitimate,Family Conversation
+"Hello, Rajesh from procurement. We received your quotation for office supplies. Need to discuss terms before finalizing PO.",legitimate,Business Conversation
+"Namaste, main Vikas Traders se. Aapka order dispatch kar diya, E-way bill bhej raha hoon.",legitimate,Business Conversation
+"Good afternoon, Anita from HR. Your sales position interview scheduled 3 PM. Updated resume laayein.",legitimate,Business Conversation
+"Sir, client meeting reschedule: Wednesday ki jagah Thursday 11 AM possible?",legitimate,Business Conversation
+"Mam, project deadline extend ki gayi. New timeline Monday evening 6 PM.",legitimate,Business Conversation
+"Hello, IT support. Your new laptop configured and ready for pickup.",legitimate,Business Conversation
+"Namaste, transport department se. Gadi ka permit renewal aaj karna hai, documents bhejein.",legitimate,Business Conversation
+"Sir, vendor payment pending, approval nahi diya
